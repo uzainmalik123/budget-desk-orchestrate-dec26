@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import ast
 import base64
+import functools
 import hashlib
 import json
 import math
@@ -16,6 +17,8 @@ from pathlib import Path
 from . import data, verify
 
 CACHE_DIR = Path(os.environ.get("BUDGET_DESK_CACHE", Path(__file__).resolve().parents[1] / ".cache"))
+
+ASSETS_DIR = Path(__file__).resolve().parent / "assets"
 
 # --------------------------------------------------------------------------- calc
 
@@ -166,8 +169,53 @@ def _image_for_model(path: Path, width: int) -> bytes:
     return out.read_bytes() if out.exists() and out.stat().st_size else path.read_bytes()
 
 
-def inspect_creative(ad_id: str, start_ms: int | None = None, end_ms: int | None = None, frames: int = 6) -> list[dict]:
-    """Return MCP content blocks: a text header, then the image or sampled video frames."""
+@functools.lru_cache(maxsize=None)
+def _asset_json(name: str) -> dict:
+    """Optional pre-built asset files (audio transcripts, creative cards). Missing file means feature off."""
+    p = ASSETS_DIR / name
+    if not p.exists():
+        return {}
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+
+
+def audio_transcript(media_path: str, lo_ms: int | None = None, hi_ms: int | None = None) -> dict | None:
+    """Speech in a clip, from assets/audio_transcripts.json (built by scripts/transcribe_audio.py).
+
+    Returns None when the clip was never transcribed, so the caller can say audio is unavailable.
+    """
+    t = _asset_json("audio_transcripts.json").get(media_path)
+    if t is None:
+        return None
+    segs = [g for g in t["segments"] if (hi_ms is None or g["start_ms"] < hi_ms) and (lo_ms is None or g["end_ms"] > lo_ms)]
+    return {
+        "source": f"machine transcript ({t.get('model', 'speech model')}), language {t.get('language')}; may contain errors, "
+                  "so quote it as a machine transcript and prefer on-screen text when the two differ",
+        "speech_in_window": [{"start": _fmt_ts(g["start_ms"]), "end": _fmt_ts(g["end_ms"]), "start_ms": g["start_ms"],
+                              "end_ms": g["end_ms"], "text": g["text"]} for g in segs],
+        "speech_elsewhere_in_clip": len(t["segments"]) - len(segs),
+        "note": None if segs else "no speech detected in this window (music, ambient sound or silence)",
+    }
+
+
+def creative_card(media_path: str) -> dict | None:
+    """A cached text description of one asset, from assets/creative_cards.json (scripts/build_creative_cards.py)."""
+    return _asset_json("creative_cards.json").get(media_path)
+
+
+def cards_enabled() -> bool:
+    return os.environ.get("BUDGET_DESK_CARDS", "") == "1"
+
+
+def inspect_creative(ad_id: str, start_ms: int | None = None, end_ms: int | None = None, frames: int = 6,
+                     look: bool = False) -> list[dict]:
+    """Return MCP content blocks: a text header, then the image or sampled video frames.
+
+    With BUDGET_DESK_CARDS=1 and a cached creative card, a call without a time window and without
+    look=true returns the card as text only (no image tokens). A window or look=true always returns pixels.
+    """
     ad = data.rows("ads", "select * from ads where ad_id=?", (ad_id,))
     if not ad:
         return [{"type": "text", "text": json.dumps({"error": f"unknown ad {ad_id}"})}]
@@ -177,15 +225,36 @@ def inspect_creative(ad_id: str, start_ms: int | None = None, end_ms: int | None
     if not ad["media_path"]:
         header["media"] = "none: this ad is text only (copy and CTA are the whole creative)"
         return [{"type": "text", "text": json.dumps(header, ensure_ascii=False)}]
-    path = data.DATASET_DIR / ad["media_path"]
-    if not path.exists():
-        header["error"] = "media file missing"
+    # media_path holds one file, or several newline-separated files for a carousel ad.
+    rel_paths = [p.strip() for p in ad["media_path"].splitlines() if p.strip()]
+    paths = [data.DATASET_DIR / p for p in rel_paths]
+    if not paths or any(not p.exists() for p in paths):
+        header["error"] = "media file missing: " + ", ".join(r for r, p in zip(rel_paths, paths) if not p.exists())
         return [{"type": "text", "text": json.dumps(header, ensure_ascii=False)}]
-    if path.suffix.lower() in (".jpg", ".jpeg", ".png"):
-        header["media"] = "still image follows"
-        img = _image_for_model(path, 768)
-        return [{"type": "text", "text": json.dumps(header, ensure_ascii=False)},
-                {"type": "image", "data": base64.b64encode(img).decode(), "mimeType": "image/jpeg"}]
+    if len(paths) > 1:
+        header["media_path"] = rel_paths
+    path = paths[0]
+    card = creative_card(ad["media_path"]) if cards_enabled() else None
+    if card and not look and start_ms is None and end_ms is None:
+        header["media"] = ("creative card (cached description of this asset, written once from the pixels). "
+                           "Call again with look=true, or with start_ms/end_ms for a video window, to see the pixels yourself "
+                           "before citing a timestamp or a detail the card does not state.")
+        header["creative_card"] = card
+        return [{"type": "text", "text": json.dumps(header, ensure_ascii=False)}]
+    if all(p.suffix.lower() in (".jpg", ".jpeg", ".png") for p in paths):
+        if len(paths) == 1:
+            header["media"] = "still image follows"
+            img = _image_for_model(path, 768)
+            return [{"type": "text", "text": json.dumps(header, ensure_ascii=False)},
+                    {"type": "image", "data": base64.b64encode(img).decode(), "mimeType": "image/jpeg"}]
+        header["media"] = f"carousel of {len(paths)} still images follows, in the order viewers swipe through them"
+        content = [{"type": "text", "text": json.dumps(header, ensure_ascii=False)}]
+        for i, (rel, p) in enumerate(zip(rel_paths, paths), 1):
+            content.append({"type": "text", "text": f"image {i} of {len(paths)}: {rel}"})
+            content.append({"type": "image", "data": base64.b64encode(_image_for_model(p, 640)).decode(), "mimeType": "image/jpeg"})
+        return content
+    if len(paths) > 1:
+        header["error"] = "mixed or multi-file video media is not supported; only the first file is shown"
     if not ffmpeg_path():
         header["error"] = ("video frames unavailable: ffmpeg not found (install ffmpeg or set FFMPEG=/path/to/ffmpeg). "
                            "Do not describe what the video shows; rely on copy, CTA and segment metrics, and say the footage was not inspected.")
@@ -203,7 +272,12 @@ def inspect_creative(ad_id: str, start_ms: int | None = None, end_ms: int | None
         stamps = sorted({int(lo + (last - lo) * i / (n - 1)) for i in range(n)})
     header.update({"media": "video frames follow, each labelled with its timestamp from the start of the linked original video",
                    "video_duration_ms": dur, "window_ms": [lo, hi], "frame_timestamps_ms": stamps,
-                   "note": "No audio is available to this tool. Timestamps are positions in the original file."})
+                   "note": "Timestamps are positions in the original file."})
+    speech = audio_transcript(ad["media_path"], lo, hi)
+    if speech is None:
+        header["audio"] = "No audio transcript is available for this clip. Do not state what is said in it."
+    else:
+        header["audio"] = speech
     content = [{"type": "text", "text": json.dumps(header, ensure_ascii=False)}]
     for ms in stamps:
         img = _frame(path, ms, 448)

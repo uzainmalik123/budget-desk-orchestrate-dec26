@@ -32,8 +32,9 @@ def run_case(case_id: str, run_dir: Path, model: str, timeout: int = 900, extra_
             f.unlink()
     env = {"BUDGET_DESK_CASE": case_id, "BUDGET_DESK_OUT": str(out_file), "BUDGET_DESK_TRACE": str(trace_file),
            "BUDGET_DESK_DATASET": str(data.DATASET_DIR)}
-    if os.environ.get("FFMPEG"):
-        env["FFMPEG"] = os.environ["FFMPEG"]
+    for passthrough in ("FFMPEG", "BUDGET_DESK_CARDS", "BUDGET_DESK_MAX_SUBMITS"):
+        if os.environ.get(passthrough):
+            env[passthrough] = os.environ[passthrough]
     cfg = {"mcpServers": {"desk": {"command": sys.executable, "args": [str(ROOT / "budget_desk" / "mcp_server.py")], "env": env}}}
     req = data.requests()[case_id]
     prompt = (f"Plan request {case_id} for {req['campaign_id']}. Start with get_case, finish with an accepted submit_plan."
@@ -97,19 +98,37 @@ def load(run_dir: Path, case_id: str) -> dict | None:
     return None
 
 
-def run_many(case_ids: list[str], run_dir: Path, model: str, workers: int = 8, retries: int = 2, force: bool = False) -> None:
+def run_many(case_ids: list[str], run_dir: Path, model: str, workers: int = 8, retries: int = 2, force: bool = False,
+             keep_dir: Path | None = None, backend: str = "cli") -> None:
     todo = [c for c in case_ids if force or not (load(run_dir, c) or {}).get("accepted")]
-    print(f"{len(case_ids) - len(todo)} cached, {len(todo)} to run, model={model}, workers={workers}", flush=True)
+    print(f"{len(case_ids) - len(todo)} cached, {len(todo)} to run, model={model}, workers={workers}, backend={backend}", flush=True)
+
+    if backend == "sdk":
+        from . import sdk_backend
+        client = sdk_backend.make_client()  # one client, shared by the worker threads
+
+        def run_one(cid):
+            return sdk_backend.run_case(cid, run_dir, model, client=client)
+    else:
+        def run_one(cid):
+            return run_case(cid, run_dir, model)
 
     def job(cid):
-        rec = load(run_dir, cid)
-        if rec and rec.get("accepted") and not force:
-            return rec
+        old = load(run_dir, cid)
+        if old and old.get("accepted") and not force:
+            return old
+        if old and old.get("accepted") and keep_dir:
+            # A forced re-run replaces an accepted plan: keep the earlier record for the audit trail.
+            Path(keep_dir).mkdir(parents=True, exist_ok=True)
+            (Path(keep_dir) / f"{cid}.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
         for attempt in range(retries + 1):
-            rec = run_case(cid, run_dir, model)
+            rec = run_one(cid)
             if rec["accepted"]:
                 break
             time.sleep(20 * (attempt + 1))
+        if not rec["accepted"] and old and old.get("accepted"):
+            # Never trade an accepted plan for a failed run.
+            (Path(run_dir) / f"{cid}.json").write_text(json.dumps(old, ensure_ascii=False), encoding="utf-8")
         return rec
 
     done = 0

@@ -127,6 +127,39 @@ def add_usage(tot: dict, models: dict):
         t["cost"] += u.get("costUSD", 0) or 0
 
 
+ARCHIVES = [  # folder under runs/<run>/, why its records were replaced
+    ("superseded", "re-planned after a failed review (repair pass)"),
+    ("pre_video", "re-planned once video frames could be inspected"),
+    ("pre_sqlfix", "re-planned after the read-only SQL tool was fixed"),
+    ("pre_carousel", "re-planned after carousel images became visible"),
+]
+
+
+def archived_section(run_dir: Path) -> str:
+    """Planner attempts that were replaced. They are real spend but did not produce a row of the submitted CSV."""
+    rows, grand = [], 0.0
+    for name, why in ARCHIVES:
+        files = sorted((run_dir / name).glob("*.json")) if (run_dir / name).exists() else []
+        if not files:
+            continue
+        tot: dict = {}
+        for f in files:
+            add_usage(tot, (json.loads(f.read_text(encoding="utf-8")).get("usage") or {}).get("models"))
+        tokens = sum(t["input"] + t["output"] + t["cache_read"] + t["cache_write"] for t in tot.values())
+        cost = sum(t["cost"] for t in tot.values())
+        grand += cost
+        rows.append(f"| `runs/{run_dir.name}/{name}/` | {why} | {len(files)} | {tokens:,} | {cost:.2f} |")
+    if not rows:
+        return ""
+    return ("## Earlier attempts not in the totals above\n\n"
+            "Each case counts once above, with the run that produced its row in `output.csv`. The replaced planner attempts are kept on disk and cost:\n\n"
+            "| Folder | Why replaced | Records | Total tokens | Est. cost USD |\n| --- | --- | ---: | ---: | ---: |\n" + "\n".join(rows) + "\n\n"
+            f"- Estimated planner cost of replaced attempts: ${grand:.2f}. A folder keeps one record per case (the latest one replaced there).\n"
+            "- Judge calls on replaced plans are not retained (the per-case evaluation record is overwritten), so their cost is not in this report. "
+            "The first full judging pass plus re-judging of about 125 re-planned cases is roughly 1.25 times the judge total above.\n"
+            "- Not included: sample-set development runs (`runs/dev1/`), building the optional creative cards (about $2.20 for 80 assets) and local audio transcription (no model API).\n\n")
+
+
 def usage_report(ids, run_dir: Path, results: list[dict]) -> str:
     plan_tot, judge_tot = {}, {}
     plan_calls = judge_calls = 0
@@ -195,7 +228,7 @@ Counts come from the usage block the Claude Code CLI returns for every agent run
 - Total tokens: {pt + jt:,}. Average per request: {(pt + jt) // max(n, 1):,}.
 - Estimated total cost: ${pc + jc:.2f}. Estimated cost per request: ${(pc + jc) / max(n, 1):.4f}.
 
-## How tokens are kept down
+{archived_section(run_dir)}## How tokens are kept down
 
 - The evidence pack is pre-joined and cutoff-tagged in code, so a typical case needs one retrieval call instead of many SQL round trips.
 - Arithmetic, allocation and verification run in tools, not in model output.
@@ -276,6 +309,9 @@ def main():
         from evaluation import sample_check  # noqa: WPS433
         s = sample_check.compare(sc)
         lines += ["## Sample-set regression\n", f"On the 37 sample requests the agent's allocations (ad, scope, amount) match the worked plans in `dataset/sample_output.csv` in **{s['allocation_match']} of {s['n']}** cases (run `dev1`).\n"]
+    if args.set == "scored" and not args.cases:
+        from evaluation import traps  # noqa: WPS433
+        lines += traps.markdown(results)
     lines += ["## Verdict per case\n"]
     for r in results:
         j = r.get("judge", {})

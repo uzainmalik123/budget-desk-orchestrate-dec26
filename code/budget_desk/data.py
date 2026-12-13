@@ -44,7 +44,9 @@ def rows(db: str, sql: str, args: tuple = ()) -> list[dict]:
 @functools.lru_cache(maxsize=None)
 def all_connection() -> sqlite3.Connection:
     """One in-memory connection with every table attached, for ad hoc SQL."""
-    con = sqlite3.connect(":memory:", check_same_thread=False)
+    # uri=True is required for the read-only "file:...?mode=ro" ATTACH below on SQLite builds
+    # that do not enable URI filenames by default.
+    con = sqlite3.connect(":memory:", check_same_thread=False, uri=True)
     con.row_factory = sqlite3.Row
     for name in DBS:
         con.execute(f"ATTACH DATABASE 'file:{DATASET_DIR / (name + '.sqlite')}?mode=ro' AS {name}_db")

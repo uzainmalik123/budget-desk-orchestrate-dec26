@@ -8,31 +8,46 @@ Counts come from the usage block the Claude Code CLI returns for every agent run
 
 | Provider | Model | Model calls | Input tokens (uncached) | Cache-write tokens | Cache-read tokens | Output tokens | Total tokens | Est. cost USD |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Anthropic | claude-opus-5-5 | 284 | 452 | 494,631 | 2,442,200 | 219,755 | 3,157,038 | 8.84 |
-| Anthropic | claude-sonnet-5-5 | 2566 | 4,360 | 4,240,957 | 18,259,723 | 1,331,815 | 23,836,855 | 32.12 |
+| Anthropic | claude-opus-5-5 | 298 | 450 | 674,865 | 2,698,067 | 237,634 | 3,611,016 | 10.69 |
+| Anthropic | claude-sonnet-5-5 | 2545 | 4,326 | 4,325,773 | 18,250,906 | 1,318,220 | 23,899,225 | 32.32 |
 
-- Input tokens including cache: 25,442,323. Output tokens: 1,551,570.
-- Total tokens: 26,993,893. Average per request: 53,987.
-- Estimated total cost: $40.96. Estimated cost per request: $0.0819.
-- Model calls: 2,850 (average 5.7 per request).
+- Input tokens including cache: 25,954,387. Output tokens: 1,555,854.
+- Total tokens: 27,510,241. Average per request: 55,020.
+- Estimated total cost: $43.01. Estimated cost per request: $0.0860.
+- Model calls: 2,843 (average 5.7 per request).
 
 ## Evaluator judge (produces evaluation.md)
 
 | Provider | Model | Model calls | Input tokens (uncached) | Cache-write tokens | Cache-read tokens | Output tokens | Total tokens | Est. cost USD |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Anthropic | claude-opus-5-5 | 500 | 1,000 | 3,507,674 | 479,481 | 445,076 | 4,433,231 | 37.06 |
+| Anthropic | claude-opus-5-5 | 500 | 1,000 | 3,515,880 | 483,046 | 425,570 | 4,425,496 | 36.74 |
 
-- Total tokens: 4,433,231. Average per request: 8,866.
-- Estimated total cost: $37.06. Estimated cost per request: $0.0741.
+- Total tokens: 4,425,496. Average per request: 8,850.
+- Estimated total cost: $36.74. Estimated cost per request: $0.0735.
 - Model calls: 500.
 
 ## Overall
 
 - Providers and models: Anthropic, claude-opus-5-5, claude-sonnet-5-5.
-- Total model calls: 3,350.
-- Total input tokens (including cache reads and writes): 29,430,478. Total output tokens: 1,996,646.
-- Total tokens: 31,427,124. Average per request: 62,854.
-- Estimated total cost: $78.02. Estimated cost per request: $0.1560.
+- Total model calls: 3,343.
+- Total input tokens (including cache reads and writes): 29,954,313. Total output tokens: 1,981,424.
+- Total tokens: 31,935,737. Average per request: 63,871.
+- Estimated total cost: $79.75. Estimated cost per request: $0.1595.
+
+## Earlier attempts not in the totals above
+
+Each case counts once above, with the run that produced its row in `output.csv`. The replaced planner attempts are kept on disk and cost:
+
+| Folder | Why replaced | Records | Total tokens | Est. cost USD |
+| --- | --- | ---: | ---: | ---: |
+| `runs/final/superseded/` | re-planned after a failed review (repair pass) | 36 | 2,858,147 | 4.41 |
+| `runs/final/pre_video/` | re-planned once video frames could be inspected | 75 | 5,849,073 | 11.65 |
+| `runs/final/pre_sqlfix/` | re-planned after the read-only SQL tool was fixed | 7 | 706,395 | 1.75 |
+| `runs/final/pre_carousel/` | re-planned after carousel images became visible | 6 | 387,588 | 0.56 |
+
+- Estimated planner cost of replaced attempts: $18.37. A folder keeps one record per case (the latest one replaced there).
+- Judge calls on replaced plans are not retained (the per-case evaluation record is overwritten), so their cost is not in this report. The first full judging pass plus re-judging of about 125 re-planned cases is roughly 1.25 times the judge total above.
+- Not included: sample-set development runs (`runs/dev1/`), building the optional creative cards (about $2.20 for 80 assets) and local audio transcription (no model API).
 
 ## How tokens are kept down
 

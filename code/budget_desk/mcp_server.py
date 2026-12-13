@@ -55,9 +55,10 @@ TOOLS = [
     },
     {
         "name": "inspect_creative",
-        "description": "Look at what viewers saw. Returns the ad's copy and CTA plus its still image, or frames sampled from its video. For video pass start_ms/end_ms to sample a window (for example the played window from video_segments, or a narrower range to pin down a timestamp) and frames (1-10). Timestamps are from the start of the linked original video.",
+        "description": "Look at what viewers saw. Returns the ad's copy and CTA plus its still image, or frames sampled from its video. For video pass start_ms/end_ms to sample a window (for example the played window from video_segments, or a narrower range to pin down a timestamp) and frames (1-10). Timestamps are from the start of the linked original video. When a machine transcript of the clip's audio exists, the lines spoken inside the window are returned with their timestamps.",
         "inputSchema": {"type": "object", "properties": {
-            "ad_id": {"type": "string"}, "start_ms": {"type": "integer"}, "end_ms": {"type": "integer"}, "frames": {"type": "integer"}},
+            "ad_id": {"type": "string"}, "start_ms": {"type": "integer"}, "end_ms": {"type": "integer"}, "frames": {"type": "integer"},
+            "look": {"type": "boolean", "description": "Return the pixels even when a cached creative card exists."}},
             "required": ["ad_id"]},
     },
     {
@@ -103,7 +104,8 @@ def call_tool(name: str, args: dict) -> list[dict]:
         req = data.requests()[CASE]
         return _text(data.peer_evidence(req["campaign_id"], req["as_of"]))
     if name == "inspect_creative":
-        return tools.inspect_creative(args.get("ad_id", ""), args.get("start_ms"), args.get("end_ms"), args.get("frames") or 6)
+        return tools.inspect_creative(args.get("ad_id", ""), args.get("start_ms"), args.get("end_ms"), args.get("frames") or 6,
+                                      bool(args.get("look")))
     if name == "calc":
         return _text(tools.calc(args.get("expressions") or []))
     if name == "allocate":
