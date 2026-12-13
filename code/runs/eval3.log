@@ -1,0 +1,3 @@
+repairing 34 failed cases with claude-opus-5-5
+{'pass': 286, 'pass_with_notes': 204, 'fail': 10}
+wrote evaluation/evaluation.md and evaluation/usage_report.md
