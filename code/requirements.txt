@@ -1,0 +1,4 @@
+# The agent, the evaluator and the tests use the Python standard library only (Python 3.10+).
+# External programs: the Claude Code CLI (`claude`) and ffmpeg. See README.md, section Setup.
+# Optional Python packages are listed in requirements-optional.txt (audio transcription)
+# and `anthropic` is needed only for `--backend sdk`.

@@ -1,0 +1,2962 @@
+{
+ "media/amazon/grocery-feeding-a-household-1075967455322605.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including cut points and exact transition timing. No CTA button or ZIP code/delivery text is visible in the frames, though the ad copy mentions both. Music or sound effects are not determinable from the transcript. Who says each spoken line cannot be told from the transcript. The 'Capacola' word may be a transcription error.",
+  "on_screen_text": [
+   "amazon grocery (on bags at 00:00.0)",
+   "amazon",
+   "Low prices, every day.",
+   "amazon grocery (on bag in app banner)",
+   "Spend less.",
+   "Smile more.",
+   "amazon grocery (on bag at end)"
+  ],
+  "people_and_setting": "One adult woman with long brown hair, black collared top, dark jeans and belt. Outdoors at a white-and-black front door with a doormat and planter (00:00-01.7), then indoors at a kitchen/dining table with at least two girls in blue sports jerseys and food: sandwiches, apples, strawberries, oranges, grapes, jars (06.6-09.9). A hand holds a mint-green phone against a blurred outdoor background (03.3-05.0). The final shot is a table in a dim room with no people.",
+  "product_visibility": "Amazon Grocery branded paper bags are clear on the porch at 00:00.0. The app screen with the Amazon Grocery banner is shown close-up at 03.3-05.0. The table scene at 06.6-09.9 shows food but no visible Amazon branding. The end shot at 11.6-14.9 shows a single Amazon Grocery bag with carrots, tomatoes, basil, dill and bread, centered and legible through the last 3+ seconds.",
+  "spoken_lines": [
+   "00:00.0-00:05.3 With Amazon Grocery, you can finally spend less on all those vultures who eat your food.",
+   "00:05.3-00:09.0 Like you're a kid and a bunch of other people's kids.",
+   "00:09.0-00:10.5 No Capacola?",
+   "00:10.5-00:11.5 Uh, no.",
+   "00:11.5-00:14.5 So spend less on your groceries with Amazon. (machine transcript, may contain errors)"
+  ],
+  "summary": "A woman in a black top and jeans steps out of a front door past Amazon Grocery paper bags on the porch, then a hand holds a phone showing the Amazon app with a 'Low prices, every day.' Amazon Grocery banner. She is then at a kitchen table full of food with several kids, and the clip ends on an Amazon Grocery bag of produce on a table with 'Spend less. Smile more.'",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman exits front door; three Amazon Grocery paper bags on the porch."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Close-up of the woman smiling, looking off to the side."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Hand holds phone showing Amazon app with green 'Low prices, every day.' banner and grocery bag."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "Same phone shot, slightly shifted."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Woman at a table of food with kids, speaking."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Same table; a girl reaches for food, woman looks at camera."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Woman turns toward a girl on the left; girl on the right eats."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "End card: Amazon Grocery bag with produce, text 'Spend less. Smile more.'"
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Same end card, unchanged."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Same end card, unchanged."
+   }
+  ]
+ },
+ "media/amazon/grocery-fiber-staples-1651592216504856.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames (cuts, motion, and exactly when the text appears). The ad copy's ZIP code delivery message and the 'Shop Now' CTA do not appear in the frames. The people's identities, and any price terms or disclaimers beyond the legible text, cannot be determined. Speech is from a machine transcript and may contain errors.",
+  "on_screen_text": [
+   "amazon grocery (on paper bags, repeated)",
+   "amazon",
+   "Low prices, every day.",
+   "amazon grocery (on phone screen bag)",
+   "Spend less.",
+   "Spend less. Smile more."
+  ],
+  "people_and_setting": "A woman with shoulder-length brown hair in a dark navy collared top appears at a front door with a doormat and plants, and later at a wooden kitchen table by a window with greenery, holding a white mug. A bearded man in a gray sweatshirt holds a glass of green drink in a kitchen with cut vegetables on the counter. One hand holding a phone is shown outdoors with a blurred background.",
+  "product_visibility": "Amazon Grocery paper bags are visible with logo at 00:00.0 on the doorstep. The phone app screen with the Amazon logo and a green 'Low prices, every day.' panel is shown at 03:3 (00:03.3). A full Amazon Grocery bag with carrots, dill, tomatoes, basil and bread is centered, with logo clearly readable, from 00:11.6 to the end (00:14.9).",
+  "spoken_lines": [
+   "00:00.0–00:04.5 (machine transcript): \"With Amazon Grocery, you can finally spend less on all the people you love,\"",
+   "00:04.5–00:06.8: \"like your husband and his latest health kit.\"",
+   "00:06.8–00:09.0: \"Hey babe, this cold is not going to cleanse itself.\"",
+   "00:09.0–00:11.4: \"That's disgusting.\"",
+   "00:11.4–00:15.0: \"So spend less on your groceries with Amazon.\""
+  ],
+  "summary": "A woman in a dark top and jeans walks out a front door past Amazon Grocery paper bags on the step, then a hand holds a phone showing an Amazon Grocery ad screen. She speaks to camera at a kitchen table with a mug, a man in a gray sweatshirt drinks a green drink, and the clip ends on an Amazon Grocery bag of produce on a table with 'Spend less.' then 'Spend less. Smile more.'",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman in dark top and jeans steps out of a white front door; three Amazon Grocery paper bags on the step."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Close-up of the woman's torso and face, smiling, in front of the black door."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Hand holds a phone showing the Amazon app with a green panel 'Low prices, every day.' and an Amazon Grocery bag."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "Woman seated at kitchen table with a white mug, speaking toward the camera and gesturing."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Woman lifts the mug, leaning forward, mouth open mid-speech."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Man in gray sweatshirt holding a glass of green liquid in a kitchen, in profile."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Woman at table holding the mug, looking down with a slight smile."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "Amazon Grocery bag with produce and bread on a table; text 'Spend less.' at top."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Same shot; text now 'Spend less. Smile more.'"
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Same end shot, text unchanged."
+   }
+  ]
+ },
+ "media/amul/nashik-scooping-parlour-1931441694681199.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the image is a photo or a 3D render. Whether the parlour in the image is the Panchvati, Nashik one named in the ad copy: the printed address says Sambhajinagar, Maharashtra-431136, not Nashik or Panchvati. Which flavours are sold. Any pricing or offer, since none is shown. The small green icon at top right is too small to identify.",
+  "on_screen_text": [
+   "Amul",
+   "Real Milk. Real Ice Cream.",
+   "Amul",
+   "अमूल",
+   "Ice-cream Parlour",
+   "The Taste of India",
+   "Real Milk. Real Ice-cream.",
+   "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+   "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+  ],
+  "people_and_setting": "No people visible. The photo shows a rendered or photographed parlour exterior and interior with orange bean-bag seats, small tables and a display counter. The surrounding layout is a flat graphic with clouds and icon circles.",
+  "product_visibility": "No packaged product is shown. Ice cream appears only as small icons (cup, popsicles, scoops) and as the parlour storefront with a freezer/counter inside. The Amul logo is at the top left and on the shop sign.",
+  "summary": "Still image with a light-blue top section showing a photo of an Amul ice-cream parlour storefront (Amul sign in English and Devanagari, orange bean-bag chairs, glass front, interior counter). Below, a dark-blue panel carries the headline \"YOUR FAVOURITE FLOWERS, NOW CLOSER TO YOU.\" (actually reads FLAVOURS), a small ice-cream-cup icon, and a street address. Decorative circles with ice-cream icons (pink cup, purple popsicles, orange scoops) sit at the edges."
+ },
+ "media/amul/parbhani-parlour-1705825387657865.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The opening date, the product range and prices, and any scoops or treats mentioned in the ad copy. The image shows none of these. The packaging text beyond 'LASSI' is also not legible.",
+  "on_screen_text": [
+   "ALL OF AMUL.",
+   "ALL IN ONE PLACE.",
+   "Amul",
+   "Amul Milk",
+   "AMUL PARLOUR NOW OPEN AT",
+   "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+   "LASSI (partly legible on product packs)"
+  ],
+  "people_and_setting": "Two people in red uniforms and caps stand inside a red Amul kiosk. The kiosk is shown in an illustrated or composited sky setting. The Amul mascot girl in a polka-dot dress stands on the kiosk roof.",
+  "product_visibility": "The Amul kiosk is in the centre of the frame and is clear. Its shelves hold small packaged goods, a refrigerator is on the left, and a chilled display case at the front has packs, including ones that appear to say 'LASSI'. Individual products are small and mostly not legible. The Amul logo and the 'Amul Milk' signs are clear.",
+  "summary": "A square graphic on a light blue sky background with clouds. Headline at top reads 'ALL OF AMUL. ALL IN ONE PLACE.' Below is a red Amul kiosk with a red-and-white striped awning, the Amul mascot girl on its roof, and two staff in red inside. A white curved area carries a red location pin, 'AMUL PARLOUR NOW OPEN AT' and an address. A red polka-dot band runs along the bottom."
+ },
+ "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the product is the AeroClip 2 is not shown in the image itself, only in the ad copy. The image does not show the open-ear clip design, the full earbud shape or the sparkle accessory's attachment method. Motion, audio and any other frames or the full ad layout are not shown. The ad copy and CTA (\"Shop now\") from the metadata do not appear in the image.",
+  "on_screen_text": [
+   "ANKER"
+  ],
+  "people_and_setting": "One person, only the ear, part of the hair and the fingers of one hand visible. Warm skin tones, soft blurred background, no wider setting visible. The person's face is not shown.",
+  "product_visibility": "The dark plum rounded earbud sits at the left-center of the ear opening and is partly covered by the sparkly decoration and the fingers. Much of the frame is soft focus. The earbud's shape and colour are visible. No product name or model text is legible on it. The ANKER logo is the only brand mark.",
+  "summary": "Vertical close-up still of a human ear. Two manicured fingers hold a sparkly jewel-like cluster (clear stones) clipped onto a dark plum/burgundy earbud at the ear. The ANKER logo sits in the top-left corner."
+ },
+ "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether this is a frame from a video or a standalone image. Anything spoken or any motion. What the caption says after \"The Anker\". Whether the man is Mrwhosetheboss. The shirt text is only partly visible. The ad copy's CTA and text overlay are not rendered in the image itself.",
+  "on_screen_text": [
+   "The Anker"
+  ],
+  "people_and_setting": "One man, smiling, short dark hair and beard, navy t-shirt with partial white lettering (visible letters look like \"B\" and \"SS\"), orange/red wristband on the raised hand. He stands against a pale blue-grey wall with a blurred gold circular object behind his left side (viewer's left). Indoor, looks like a studio or home. The ad copy names Mrwhosetheboss, but nothing in the image states who the man is.",
+  "product_visibility": "A small black C-shaped clip earbud is held between his fingers in the upper-left of centre. It is small and out of focus, with no legible branding on it. The product is named only in the caption (\"The Anker\") and the ad copy (AeroClip 2).",
+  "summary": "Vertical still of a smiling bearded man with dark hair in a navy t-shirt holding a small black clip-style earbud toward the camera. The whole frame is blurred, including the earbud. A cyan caption with black outline reads \"The Anker\" mid-frame. Ad copy supplied separately credits the test to Mrwhosetheboss and has the CTA \"Shop now\"."
+ },
+ "media/apple/android-trade-in-1059952120380116.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The model name (e.g. iPhone 18 Pro) is not stated in the image. The image does not show any trade-in offer, Android phone, price, or CTA; those appear only in the separate ad copy. The exact colour name cannot be confirmed.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Plain white studio background with the product only.",
+  "product_visibility": "The product fills the frame and is centred. The back of one black phone, with its three camera lenses and Apple logo, is in front. The front of a second black phone, with its screen and wallpaper, sits behind it on the right. Both are clearly visible.",
+  "summary": "A still product image on a white background shows two black smartphones overlapping: one seen from the back with a triple-lens camera block, flash and an Apple logo, and one seen from the front with a dark wallpaper of white curved line shapes and a pill-shaped notch at the top. No text overlay."
+ },
+ "media/apple/iphone-trade-in-1446205074020714.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The exact iPhone model can't be confirmed from the image. Any trade-in price, offer or branding text is not in the image. The ad copy and CTA (\"Check trade-in value\") come from the metadata, not the image.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Plain white studio-style background.",
+  "product_visibility": "The product fills the frame and is centered. The back-facing iPhone is on the left and shows its three-lens camera, flash and Apple logo clearly. The front-facing iPhone is partly behind it on the right and shows its screen and Dynamic Island. Both are in silver/white tones.",
+  "summary": "A still product image on a white background shows two white/silver iPhones with triple-lens cameras overlapping. One is seen from the back with an Apple logo, and the other is seen from the front with a white, abstract curved-pattern wallpaper and a Dynamic Island cutout. The image has no text."
+ },
+ "media/att/bring-your-phone-still-1448495016928983.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad's phone models and brands cannot be identified. The full terms are not visible, and the last line of the fine print is small and may read \"Terms & rest'apply\" or similar. The CTA button \"Shop Now\" is in the ad metadata, not in the image. Nothing about motion or audio can be told from a still.",
+  "on_screen_text": [
+   "AT&T",
+   "Learn how to get",
+   "AT&T unlimited starting at",
+   "$25 mo per line",
+   "for 4 lines",
+   "AT&T may temporarily slow data speeds if the network is busy.",
+   "Taxes & fees extra. Terms & rest'apply."
+  ],
+  "people_and_setting": "Four hands with varied skin tones, shown without faces, hold phones. Visible details include rings, nail polish, a watch and a yellow sleeve. The background is a plain blue field with a lighter curved swoosh at the lower right.",
+  "product_visibility": "Four phones sit in the lower third. They are a neon yellow-green phone, a white phone with a camera bar, a teal phone and an orange phone. The phones are held in the foreground and are clearly visible, but their brands are not legible. The AT&T logo is at the top center. The plan price is the largest text.",
+  "summary": "A vertical blue AT&T ad. The AT&T logo sits at the top, followed by the headline offering AT&T unlimited from $25/mo per line for 4 lines, with a small disclaimer below. At the bottom, four hands hold up four phones in different colors against the blue background."
+ },
+ "media/att/bring-your-phone-video-1001434886017838.mp4": {
+  " timeline": [],
+  "frames_seen_ms": [
+   0,
+   1321,
+   2642,
+   3963,
+   5284,
+   6605,
+   7926,
+   9247,
+   10568,
+   11890
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Motion and transitions between sampled frames. The audio is not determinable: no speech was detected, and music or sound effects can't be judged from the frames. The disclaimer's last line is small and partly illegible, so the 'Terms & rest's apply' wording is uncertain. The 0 to 1.3s span shows only blue.",
+  "on_screen_text": [
+   "Same phones.",
+   "New plan.",
+   "AT&T",
+   "Learn how to get",
+   "AT&T unlimited starting at",
+   "$25 mo per line",
+   "for 4 lines",
+   "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply."
+  ],
+  "people_and_setting": "A hand with pink nails and rings holds a fan of phones in orange, purple, teal and white cases (5.3s). In the end card, several hands hold phones with patterned and colored cases along the bottom. There is no real-world setting, only a flat blue graphic background.",
+  "product_visibility": "The phones in cases are clearly visible at 5.3s, filling much of the frame. They are partly visible at the bottom of the end card from 7.9s to 10.6s. The AT&T logo and the $25 per line offer are legible from 7.9s to the end. The logo alone appears at 6.6s.",
+  "summary": "A square AT&T video on a solid blue background. It opens with the headline 'Same phones. New plan.', then a hand holding several colorful phone cases appears. It ends on an AT&T logo end card: 'AT&T unlimited starting at $25 mo per line for 4 lines', with a disclaimer and hands holding phones at the bottom."
+ },
+ "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4": {
+  "frames_seen_ms": [
+   0,
+   3322,
+   6644,
+   9966,
+   13288,
+   16611,
+   19933,
+   23255,
+   26577,
+   29900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including transitions and motion. The exact moment the disclaimers appear and disappear is unknown. Music and sound effects cannot be assessed beyond the machine transcript. The CTA 'Shop Now' and the Barnes & Noble name are in the ad metadata, not seen on screen in these frames.",
+  "on_screen_text": [
+   "Calico Critters®",
+   "Each set sold separately.",
+   "Batteries not included.",
+   "Red Roof Country Home Gift Set~Secret Attic Playroom~",
+   "Ensemble cadeau Maison de campagne au toit rouge",
+   "~ Salle de jeux secrète du grenier ~",
+   "Sylvanian Families Red Roof Country Home Secret Attic Playroom (on box)",
+   "EPOCH (logo, bottom right of final frame)"
+  ],
+  "people_and_setting": "Mostly toy animal figures (rabbits, cats, elephant, koala, squirrel and others) in a dollhouse, with a Christmas tree, wrapped gifts and a black piano. A child's face and hands appear at 00:06.6 and a hand holds a figure at 00:16.6. A young girl with bangs, a headband and a white cardigan holds a rabbit figure in a red dress at 00:26.6. Backgrounds are warm indoor rooms, and a snowy night scene with a starry sky at 00:23.3.",
+  "product_visibility": "The Country Home playset is visible from the first frame (blurred at 00:00.0). It is clearly shown at 00:03.3, 00:06.6 and 00:23.3, with figures and furniture in the rooms. The boxed set is shown centered with a glow at 00:29.9, with a legible title banner above it.",
+  "spoken_lines": [
+   "00:00.2 \"Caligua Cretace!\" (machine transcript, likely 'Calico Critters')",
+   "00:03.5 \"Come and see!\"",
+   "00:04.5 \"It's holiday time!\"",
+   "00:06.5 \"Everyone is full of joy!\"",
+   "00:08.5 \"Waiting for the party to begin!\"",
+   "00:10.5 \"Families and friends are arriving!\"",
+   "00:13.5 \"Singing and dancing!\"",
+   "00:15.5 \"Happy moments and love!\"",
+   "00:17.5 \"It's a magical night!\"",
+   "00:19.5 \"Sharing laughter, warmth,\"",
+   "00:21.5 \"and heartfelt moments together!\"",
+   "00:23.5 \"Best wishes from Red Roof Country Home!\"",
+   "00:27.5 \"Secret Addict Playroom!\" (machine transcript, likely 'Secret Attic Playroom')"
+  ],
+  "summary": "Vertical holiday-themed video with a red snowflake border and a persistent 'Calico Critters' logo at top. It opens on a blurred then focused Red Roof Country Home dollhouse, moves through close-ups of the critter figures, a child playing, a holiday party with gifts, tree and piano, and a snowy night wide shot of the house. It ends on a smiling girl holding a figure, then the boxed gift set with a bilingual title banner.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Blurred wide shot of the dollhouse with red roof on a table, under the logo."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Close-up of the house's open rooms with rabbit and cat figures, a ladder and a front door."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Full furnished house with a child at left placing a rabbit figure in a red dress. Caption: 'Each set sold separately.'"
+   },
+   {
+    "at": "00:10.0",
+    "shows": "Close-up of a gray cat and a rabbit in a pink floral dress beside a lit wall lamp. Caption: 'Batteries not included.'"
+   },
+   {
+    "at": "00:13.3",
+    "shows": "Figures gathered around a decorated Christmas tree holding wrapped gifts."
+   },
+   {
+    "at": "00:16.6",
+    "shows": "A rabbit figure held by a hand beside a black grand piano, with two other figures."
+   },
+   {
+    "at": "00:19.9",
+    "shows": "Group of figures around the Christmas tree in a room."
+   },
+   {
+    "at": "00:23.3",
+    "shows": "Wide night shot of the snow-covered house with figures gathered around the tree and a piano at left."
+   },
+   {
+    "at": "00:26.6",
+    "shows": "Smiling girl with closed eyes holding a rabbit figure in a red dress to her cheek."
+   },
+   {
+    "at": "00:29.9",
+    "shows": "Glowing product box over a blurred background, with the bilingual title banner above it and an EPOCH logo at bottom right."
+   }
+  ]
+ },
+ "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, such as cut timing and transitions. The frames show no price, retailer logo, Barnes & Noble branding, delivery information or call-to-action text. The ad copy's delivery message and \"Shop now\" button are not in the video itself. The machine transcript may contain errors.",
+  "on_screen_text": [
+   "Calico Critters®",
+   "*Actual product may differ in design and specifications.",
+   "Calico Critters®",
+   "Red Roof Cozy Cottage Starter Home",
+   "Premier chalet douillet au toit rouge"
+  ],
+  "people_and_setting": "A girl with curly hair and a boy in a green sweater play with the dollhouse at a white table in a bright room. They are shown at 00:01.7, 00:03.3, 00:05.0 and 00:11.6. The other shots are staged toy scenes: a garden with trees, a fence and hills, and close-ups of rooms with rabbit-like critter figures.",
+  "product_visibility": "The cottage is visible in nearly every shot. It has a red roof, cream walls, a balcony and a yellow door. It appears in the opening garden scene, on the table with the children, and in the garden front view. Split-screen close-ups show the figure at the door and mailbox, on a sofa with a coffee table, in a bed and beside a bathtub. The final frames (13.2s and 14.9s) show the retail box with the cottage and a figure next to the assembled, open-sided house with furniture.",
+  "spoken_lines": [
+   "00:00.0 \"Calico Created!\"",
+   "00:03.2 \"Red roof cozy cottage is a lovely two-story dollhouse.\"",
+   "00:06.6 \"So many fun things to do at the house!\"",
+   "00:09.0 \"Enjoy playing with Freya and with your friends!\"",
+   "00:11.8 \"Calico Created! Red roof cozy cottage starter home!\""
+  ],
+  "summary": "A 15-second toy ad for the Calico Critters Red Roof Cozy Cottage starter home. It opens on an animated-style outdoor scene with the cottage and critter figures, then cuts to a girl and a boy playing with the dollhouse on a table. Close-ups of the figures and furnished rooms follow, ending on a packaging shot beside the assembled house with a title banner.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "The Calico Critters logo is at left. The red-roofed cottage stands in a garden with trees and a fence, and eight critter figures stand in front of it."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "The girl and the boy sit at a table with the cottage between them. Both look excited."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "The boy opens the cottage door. A figure in a red dress stands inside. A small disclaimer shows at the bottom left."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "A close-up of the smiling girl beside the cottage. A figure stands on the balcony. The disclaimer is still showing."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "A front view of the cottage in the garden, with a figure in a red dress at the door."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "A split screen. On the left, a figure by the open door and pink mailbox. On the right, a figure on a sofa with a coffee table."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "A split screen. On the left, a figure in a bed. On the right, a figure in a blue dress by a bathtub."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "The girl holds a figure up to her cheek and smiles. Part of the cottage is at the right edge. The disclaimer is showing."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "An end card. The product box is at left. The open cottage with furniture and a figure is at right. The logo and the product title banner are shown."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "The end card is unchanged."
+   }
+  ]
+ },
+ "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image has no Best Buy logo, price, or CTA button visible in the frame. The ad copy and \"Shop Now\" CTA come from metadata, not the image. The exact watch variant, the original price and the sale price cannot be told from the image.",
+  "on_screen_text": [
+   "Save $250",
+   "FĒNIX",
+   "GARMIN"
+  ],
+  "people_and_setting": "No people. Flat blue studio-style graphic background with a subtle pattern of holiday icons, a yellow price tag with a punched hole, and two yellow hanging ornaments.",
+  "product_visibility": "The Garmin fēnix 8 smartwatch is large and centered, fully in view and in sharp detail. The watch face shows a digital time of 10:10, with a battery bar at 100%, step and other metric complications, and the date (AUG). The Garmin and fēnix names are legible on the watch.",
+  "summary": "A square still image on a blue background with faint holiday line icons. White text at top left reads \"Save $250\". A dark gray Garmin fēnix 8 smartwatch with a black strap sits in the center, in front of a yellow price-tag shape. Two yellow ornaments hang at top right."
+ },
+ "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4": {
+  "frames_seen_ms": [
+   0,
+   1446,
+   2893,
+   4340,
+   5786,
+   7233,
+   8680,
+   10126,
+   11573,
+   13020
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including transitions and the exact timing of caption changes. Audio: no speech was detected, and the music or sound design cannot be told from the frames. The CTA 'Check availability' comes from the ad metadata and does not appear in any frame. The model or colour names beyond the on-screen text are not stated.",
+  "on_screen_text": [
+   "BOSE",
+   "COASTAL",
+   "LIMITED-EDITION COLLECTION",
+   "Soak up",
+   "Soak up epic sound",
+   "QuietComfort Headphones (2nd Gen)"
+  ],
+  "people_and_setting": "One young woman with long reddish-blonde hair in an oversized denim jacket, against a plain blue studio backdrop. She stands still, dances with arms raised, and turns to look at the camera. In the last frames she is in profile with wind-blown hair. One frame shows no person, only a denim-wrapped object on a grey-lavender background.",
+  "product_visibility": "Product is visible in every frame. At 00:00.0–00:01.4 the full Coastal range appears: pale blue over-ear headphones with orange ear-cushion accents, plus two earbud cases and earbuds. The over-ear headphones are worn in 00:02.9–00:07.2 and 00:10.1–00:13.0. At 00:08.7 they hang alone on folded denim, with the Bose logo on the cup clearly legible. The earbuds appear only in the first two frames.",
+  "spoken_lines": [],
+  "summary": "Opens on a product still of light-blue Bose headphones, earbuds and charging cases on a blue background with 'COASTAL Limited-Edition Collection'. Then a young woman in a denim jacket wearing the headphones appears, with captions 'Soak up' / 'Soak up epic sound' and 'QuietComfort Headphones (2nd Gen)'. A product shot of the headphones hanging on folded denim follows, and the clip ends on a profile shot of the woman with hair blowing and an animated Bose logo with lines.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Product still: headphones, earbuds and cases on a blue gradient, with 'COASTAL Limited-Edition Collection' and the Bose logo top right."
+   },
+   {
+    "at": "00:01.4",
+    "shows": "Same product still, slightly shifted framing, same text."
+   },
+   {
+    "at": "00:02.9",
+    "shows": "Woman faces the camera in a denim jacket and headphones, hands at her collar. Caption 'Soak up'."
+   },
+   {
+    "at": "00:04.3",
+    "shows": "Woman dances with arms raised overhead. Caption 'Soak up epic sound'."
+   },
+   {
+    "at": "00:05.8",
+    "shows": "Close crop, woman looks over her shoulder at the camera, headphones on. No caption."
+   },
+   {
+    "at": "00:07.2",
+    "shows": "Closer crop of the same pose. Caption 'QuietComfort Headphones (2nd Gen)'."
+   },
+   {
+    "at": "00:08.7",
+    "shows": "Headphones hang on a folded denim jacket, grey background, Bose logo top right."
+   },
+   {
+    "at": "00:10.1",
+    "shows": "Profile of woman with wind-blown hair and headphones. Large animated BOSE logo with horizontal lines across the middle."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "Same profile shot. BOSE logo with a line extending right."
+   },
+   {
+    "at": "00:13.0",
+    "shows": "Same profile shot, BOSE logo and lines still shown. Final frame."
+   }
+  ]
+ },
+ "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad copy mentions the Coastal Collection, but no collection name appears in the image. The exact colour name, price and availability cannot be determined from the image. The audio features cannot be determined either. The CTA 'Shop Now' comes from the metadata and is not shown in the image.",
+  "on_screen_text": [
+   "Flex a cool hue",
+   "BOSE",
+   "Sport Open Earbuds"
+  ],
+  "people_and_setting": "One young man with short tousled brown hair and freckles. He wears a navy zip jacket with a light hood lining over a teal/green shirt with a yellow collar edge. The background is plain light blue in the top panel. The bottom panel is a tight crop of his ear and hair against the white hood lining. There is no visible location.",
+  "product_visibility": "The blue open-ear earbud is clipped to his ear in both panels. It is small in the top panel. It is large and clear in the bottom panel, where the Bose logo is visible on the earbud. The product name appears in text above it.",
+  "summary": "A still image split into two panels. The top panel shows a young man with tousled brown hair in a navy jacket over a teal shirt, pulling his hood up with both hands and looking to the side. The headline 'Flex a cool hue' overlays it. The bottom panel is a close-up of his ear wearing a blue clip-on open-ear earbud, with the Bose logo and 'Sport Open Earbuds' above it."
+ },
+ "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including how the signs are swapped and the exact shutter timing. No QR code is visible in the frames, though the legal text mentions one. The brand name is not spoken in the transcript. Any music or sound effects are not covered by the transcript. The ad_copy and CTA 'Learn More' come from the metadata, not the video frames.",
+  "on_screen_text": [
+   "Cadbury Secret Santa Postal Service",
+   "Cadbury Secret Santa (logo on shutter, 00:00.0, 00:13.2 and 00:14.9)",
+   "Send a free gift secretly",
+   "Look out for posters where you live",
+   "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+  ],
+  "people_and_setting": "One man in a purple sweater, grey Cadbury-branded vest and tie stands behind a hatch counter in a sorting room. Behind him are shelves of purple parcels and a lit Christmas tree, with fairy lights framing the window. A sign above the hatch shows the Secret Santa logo and a Santa with a finger to his lips. The background is purple.",
+  "product_visibility": "No chocolate bar is clearly shown. Purple parcels sit on the shelves behind him. The Cadbury logo shows on the sign, the shutter and the man's vest. The Secret Santa logo is the main branding.",
+  "spoken_lines": [
+   "00:01.7-00:04.7 (machine transcript): Send a free gift secretly to someone special",
+   "00:05.9-00:10.5 (machine transcript): Look out for posters where you live"
+  ],
+  "summary": "A vertical Cadbury Secret Santa ad set at a purple 'Postal Service' hatch. It opens on a closed shutter with the Secret Santa logo. A uniformed postal worker then appears in the window holding purple signs reading 'Send a free gift secretly' and later 'Look out for posters where you live', turns to the shelves behind him, and smiles. The shutter closes on the Cadbury Secret Santa logo.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Closed purple shutter with the Cadbury Secret Santa logo under the 'Postal Service' sign; legal text at the bottom."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Shutter open. The man gestures and holds up a purple sign, tilted, reading 'Send a free gift secretly'."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "He holds the sign level, facing the camera and smiling."
+   },
+   {
+    "at": "00:04.9",
+    "shows": "He looks down at the same sign."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "He turns away to the shelves and is blurred by motion. No sign is visible."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "He faces the camera with a sideways glance, holding a new sign: 'Look out for posters where you live'."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "He looks down at the same sign."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "The sign is gone. He smiles and gestures toward the shelves, with the Cadbury logo visible on his vest."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "The shutter is coming down, blurred, with the Secret Santa logo on it."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Shutter closed, showing the Cadbury Secret Santa logo."
+   }
+  ]
+ },
+ "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4": {
+  "frames_seen_ms": [
+   0,
+   660,
+   1320,
+   1980,
+   2640,
+   3300,
+   3960,
+   4620,
+   5280,
+   5940
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including the exact moments the shutter moves. The frames show no QR code, no call-to-action button text and no chocolate product. The man's name is not shown on screen. Audio is limited to the machine transcript, and there is no music or sound-effect information.",
+  "on_screen_text": [
+   "Cadbury Secret Santa",
+   "Postal Service",
+   "Send a free gift secretly",
+   "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+  ],
+  "people_and_setting": "One man in a purple shirt and tie with a grey vest bearing a Cadbury logo. He stands behind a kiosk window labelled 'Postal Service'. Behind him are shelves of purple parcels and a lit Christmas tree. Fairy lights and greenery frame the window. The background is purple.",
+  "product_visibility": "No chocolate product is shown. Branding appears as the Cadbury Secret Santa logo, with a Santa figure making a shush gesture, on the kiosk sign throughout and large on the closed shutter at the start and end. The worker's vest carries a small Cadbury logo, and he holds a purple parcel in the 00:00.7 frame.",
+  "spoken_lines": [
+   "00:01.1–00:04.2 (machine transcript): \"Send a free gift secretly to someone special\""
+  ],
+  "summary": "A vertical Cadbury Secret Santa ad set at a purple 'Postal Service' kiosk window. It opens on a closed shutter showing the Secret Santa logo. The shutter lifts to reveal a postal worker in a Cadbury-branded vest, who holds up a purple sign reading 'Send a free gift secretly' and speaks. The shutter closes again to the logo, which holds to the end.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Wide view of the kiosk with the shutter closed. The large Cadbury Secret Santa logo is on the shutter. Legal text is at the bottom."
+   },
+   {
+    "at": "00:00.7",
+    "shows": "Closer framing. The shutter has risen and the worker is visible, raising one arm and holding a purple parcel in the other hand."
+   },
+   {
+    "at": "00:01.3",
+    "shows": "The worker smiles and holds up a purple sign reading 'Send a free gift secretly'."
+   },
+   {
+    "at": "00:02.0",
+    "shows": "He holds the sign in front of him and appears to speak."
+   },
+   {
+    "at": "00:02.6",
+    "shows": "Same pose, with the sign held a little lower."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Same pose, with the sign held in both hands."
+   },
+   {
+    "at": "00:04.0",
+    "shows": "Same pose and sign, and he still appears to speak."
+   },
+   {
+    "at": "00:04.6",
+    "shows": "He looks down and tilts his head forward over the sign. The shutter is starting to come down behind him."
+   },
+   {
+    "at": "00:05.3",
+    "shows": "The shutter is closed and shows the Cadbury Secret Santa logo."
+   },
+   {
+    "at": "00:05.9",
+    "shows": "Same closed-shutter logo frame, held to the end."
+   }
+  ]
+ },
+ "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4": {
+  "frames_seen_ms": [
+   0,
+   1098,
+   2197,
+   3296,
+   4395,
+   5494,
+   6593,
+   7692,
+   8791,
+   9890
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Audio: no speech was detected in the transcript, and any music or sound effects cannot be told from the frames. The exact motion between sampled frames, such as the headline's entrance and Santa's slide path, is not visible. The frames show no QR code and no gift or bar. Any end-card or CTA button outside the video frames is also unknown.",
+  "on_screen_text": [
+   "Cadbury Secret Santa (logo lockup)",
+   "Search Cadbury Secret Santa",
+   "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+   "Send a free gift secretly to someone special."
+  ],
+  "people_and_setting": "No real people. A stylised felt-craft cartoon Santa (red hat, white beard and moustache, red felt finger raised to his lips) on a purple fabric-look background with white snow dots and a dashed yellow stitch border.",
+  "product_visibility": "No chocolate bar or physical product is shown. The Cadbury Secret Santa logo sits in the lower centre in every frame, with 'Search Cadbury Secret Santa' below it and small legal text beneath that. No QR code is visible in the sampled frames, although the legal text mentions scanning one.",
+  "spoken_lines": [],
+  "summary": "Vertical purple felt-textured card with a dashed yellow stitched border and white dots like snow. It opens with only the Cadbury Secret Santa logo and a search line. A headline fades in, then a felt-style Santa slides in from the right edge and ends centred with a finger to his lips in a shushing gesture. The final frames hold on Santa, headline, logo and search line.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Purple background with snow dots and stitched border. Only the Cadbury Secret Santa logo, 'Search Cadbury Secret Santa' and legal text are visible."
+   },
+   {
+    "at": "00:01.1",
+    "shows": "Headline 'Send a free gift secretly to someone special.' appears at top. A sliver of Santa's red hat and white beard begins entering at the right edge."
+   },
+   {
+    "at": "00:02.2",
+    "shows": "Santa's face peeks in from the right edge, partly cropped, eyes glancing sideways, red finger visible."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Santa still peeking from the right, similar position, eyes looking slightly different."
+   },
+   {
+    "at": "00:04.4",
+    "shows": "Santa has moved further into frame, finger raised to lips in a shush."
+   },
+   {
+    "at": "00:05.5",
+    "shows": "Santa is centred below the headline, fully visible, finger to lips."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Santa appears slightly larger and the headline is slightly shifted or scaled, as if a small bounce or pulse."
+   },
+   {
+    "at": "00:07.7",
+    "shows": "Santa settled in centre with shushing gesture, headline in normal position."
+   },
+   {
+    "at": "00:08.8",
+    "shows": "Same static layout as the previous frame."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Same static layout, final frame."
+   }
+  ]
+ },
+ "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg": {
+  " people_and_setting": "",
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "No call-to-action button or text appears in the image (the cta field is null). Price, shop locations and the matcha variant mentioned in the ad copy do not appear in the image. Ad performance and the accompanying copy's placement are not visible.",
+  "on_screen_text": [
+   "CHAGEE",
+   "layered, creamy, indulgent",
+   "Silky cap & cocoa dusting",
+   "Da Hong Pao tea",
+   "tiramisu Base",
+   "tea'ramisu Da Hong Pao Milk tea with Cap"
+  ],
+  "people_and_setting": "No people. Product photographed against a dark brown backdrop inside a polaroid frame, placed on a grey paper-textured background.",
+  "product_visibility": "The tiramisu Da Hong Pao milk tea cup is the central subject in the large polaroid, fully visible and in clear focus, with the CHAGEE wordmark on the cup. The cocoa-dusted cap is visible on top. A second small polaroid shows a close-up of the tea's colour and swirl.",
+  "summary": "A static CHAGEE ad on a light grey textured background. The CHAGEE logo is at top centre. Below it, a large polaroid-style photo shows a clear cup of creamy tan milk tea with a cocoa-dusted dark cap and a CHAGEE logo on the cup, against a dark brown background. A smaller overlapping polaroid shows a swirled orange-amber close-up labelled as Da Hong Pao tea. Handwritten-style captions with arrows surround the photos, and a title line sits at the bottom."
+ },
+ "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "No CTA button text appears in the images. Card 3's tea'ramisu Da Hong Pao milk tea is shown with a lid and patterned cup, while card 1 shows a clear cup with a cap; the images do not state whether these are the same or different products. Prices, shop locations and dates are not shown. The ad copy mentions participating shops, but the images do not.",
+  "on_screen_text": [
+   "CHAGEE",
+   "layered, creamy, indulgent",
+   "Silky cap & cocoa dusting",
+   "Da Hong Pao tea",
+   "tiramisu Base",
+   "tea'ramisu Da Hong Pao Milk tea with Cap",
+   "① tea'ramisu Matcha Latte",
+   "(earthy, creamy, smooth)",
+   "tiramisu base",
+   "Matcha tea base",
+   "Silky cap",
+   "② tea'ramisu Matcha Latte with Cap",
+   "(layered, creamy, indulgent)",
+   "velvety, full-bodied, smooth",
+   "tiramisu Base",
+   "Da Hong Pao tea",
+   "tea'ramisu Da Hong Pao Milk tea"
+  ],
+  "people_and_setting": "No people. Stylised flat-lay of polaroid-style photo frames on a grey paper or white lace-textured background, with handwritten-style labels and arrows. Drinks are photographed against dark brown backdrops.",
+  "product_visibility": "Product is the focus of every card. Card 1: a clear cup with a brown-topped cap, centred in a large polaroid, with a close-up of the tea in a smaller polaroid. Card 2: two cups, left uncapped with green matcha foam on top and layered green and cream, right with a brown cap. Card 3: a cup with orange and brown honeycomb-pattern sleeve art, black lid and CHAGEE wordmark, centred in stacked polaroids. The CHAGEE name is on each cup and in the logo.",
+  "summary": "Three-card carousel in a polaroid/scrapbook style on a textured grey-white background with the CHAGEE logo at top of each. Card 1 shows a clear CHAGEE cup of tea'ramisu Da Hong Pao milk tea with a cocoa-dusted cap beside a polaroid of Da Hong Pao tea. Card 2 shows two tea'ramisu matcha latte cups, one without and one with a cap. Card 3 shows a lidded, patterned CHAGEE cup of tea'ramisu Da Hong Pao milk tea."
+ },
+ "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The still shows no CTA, price, or Da Hong Pao oolong option, though the ad copy mentions that option. The file does not show participating locations or any dates. It does not show whether the image is part of a carousel; the \"-02\" in the filename hints at that but does not confirm it.",
+  "on_screen_text": [
+   "CHAGEE",
+   "① tea'ramisu Matcha Latte",
+   "(earthy, creamy, smooth)",
+   "tiramisu base",
+   "Matcha tea base",
+   "① (cup marker)",
+   "② (cup marker)",
+   "Silky cap",
+   "② tea'ramisu Matcha Latte with Cap",
+   "(layered, creamy, indulgent)",
+   "CHAGEE (printed on both cups)"
+  ],
+  "people_and_setting": "No people. The only figure is the illustrated character in the red CHAGEE logo. The setting is a polaroid-style photo frame on a grey paper background, with small blue decorative flourishes at the left and right edges. Inside the photo is a dark brown backdrop.",
+  "product_visibility": "Two CHAGEE cups are centred in the polaroid photo and clearly visible. Cup 1, on the left, has an open top with green matcha foam and a green layer over a creamy tan layer. Cup 2, on the right, has a brown dome-shaped cap lid, a creamy tan upper layer and a green lower layer. Handwritten labels point to the tiramisu base, the matcha tea base and the silky cap.",
+  "summary": "A CHAGEE-branded vertical still on a light grey textured background. The logo sits at top, with the heading \"① tea'ramisu Matcha Latte\" below it. A polaroid-style photo in the middle shows two clear cups of matcha latte on a dark brown background with handwritten labels. A second heading, \"② tea'ramisu Matcha Latte with Cap\", sits below the photo."
+ },
+ "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Prices, any motion or transitions, and how the carousel appears in a feed. The ad copy is truncated in the data, so the full text is unknown. The cup on slide 3 has a different design from slide 1, and the frames don't say whether it is the same drink in different packaging.",
+  "on_screen_text": [
+   "CHAGEE (logo on all three slides)",
+   "Slide 1: layered, creamy, indulgent",
+   "Slide 1: Silky cap & cocoa dusting",
+   "Slide 1: Da Hong Pao tea",
+   "Slide 1: tiramisu Base",
+   "Slide 1: tea'ramisu Da Hong Pao Milk tea with Cap",
+   "Slide 2: ① tea'ramisu Matcha Latte",
+   "Slide 2: (earthy, creamy, smooth)",
+   "Slide 2: tiramisu base",
+   "Slide 2: Matcha tea base",
+   "Slide 2: Silky cap",
+   "Slide 2: ② tea'ramisu Matcha Latte with Cap",
+   "Slide 2: (layered, creamy, indulgent)",
+   "Slide 3: velvety, full-bodied, smooth",
+   "Slide 3: tiramisu Base",
+   "Slide 3: Da Hong Pao tea",
+   "Slide 3: tea'ramisu Da Hong Pao Milk tea",
+   "Ad copy: A little indulgence, in more ways than one. From the roasted depth of Da Hong Pao Oolong to the earthy notes of Matcha, each cup (text cut off in source)",
+   "CTA: Learn More"
+  ],
+  "people_and_setting": "No people. Product photos on dark brown backgrounds, set inside white polaroid frames on a light grey paper or lace-textured backdrop.",
+  "product_visibility": "The product is the focus of every slide. Slide 1: a clear cup with a tan milk tea and a brown cocoa-dusted cap, plus a close-up of orange tea swirl. Slide 2: two cups with green matcha layered over a creamy tiramisu base. The left cup has green foam on top and the right cup has a brown cap. Slide 3: a cup with an orange and brown honeycomb-style CHAGEE print and a black lid. The CHAGEE name is on the cups.",
+  "summary": "Three-slide carousel for CHAGEE's tiramisu teas, each in a polaroid-style layout on a textured light grey background with handwritten labels. Slide 1 shows a Da Hong Pao milk tea with a cocoa-dusted cap beside a small polaroid of tea swirl. Slide 2 shows two matcha lattes, one without and one with a cap. Slide 3 shows the Da Hong Pao milk tea in a patterned, lidded CHAGEE cup."
+ },
+ "media/cursor/demo-first-review-1533986461599660.mp4": {
+  "frames_seen_ms": [
+   0,
+   2916,
+   5833,
+   8750,
+   11666,
+   14583,
+   17500,
+   20416,
+   23333,
+   26250
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Who the speaker is, and whether he is a Cursor employee, is not stated on screen. The frames show no captions, no CTA text and no product interface. The ad copy mentions a starter repository, exercise tests and a first review, but none of that appears on screen or in the speech. Nothing between the sampled frames can be determined, including the exact cut points and any gestures or background audio such as music.",
+  "on_screen_text": [
+   "CURSOR"
+  ],
+  "people_and_setting": "One man with short dark curly hair, wearing a dark navy crewneck sweater. He sits at a wooden table in a bright room with a chalkboard covered in sketches, framed pictures and a plant behind him. A laptop with an Apple logo on its lid faces away from the camera in the wide shots. He looks off to the side and gestures with his hands while talking. It looks like an interview.",
+  "product_visibility": "The Cursor software is never shown on screen, and no UI or code is visible. The laptop lid is the only device in view, and its screen is not visible. The Cursor logo mark appears at 00:23.3 and the logo with the CURSOR wordmark at 00:26.2, both centered on white.",
+  "spoken_lines": [
+   "00:00.0–00:03.7 \"One of the really cool things that we found and used a lot internally,\"",
+   "00:03.7–00:05.9 \"having multiple agents run on a single prompt,\"",
+   "00:05.9–00:08.9 \"where before, if you have a bunch of agents go work on a single prompt,\"",
+   "00:08.9–00:11.3 \"they'd come back with, you know, four times the code,\"",
+   "00:11.3–00:15.6 \"and you said to review a lot more code, and it was not that helpful or not that enjoyable.\"",
+   "00:15.6–00:19.8 \"Now they can come back with working prototypes and demos of their work,\"",
+   "00:19.8–00:23.4 \"and so you can really quickly move through and see which one gave you the best result.\" (machine transcript, may contain errors)"
+  ],
+  "summary": "A dark-haired man in a navy sweater sits at a wooden table with a closed-back laptop, talking to someone off-camera. The video cuts between a wide shot of him in front of a chalkboard and close-ups of him gesturing as he speaks. It ends on a Cursor logo mark and then the CURSOR wordmark on a white background.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Wide shot: the man sits behind the laptop in front of the chalkboard, looking down and to the left as he speaks."
+   },
+   {
+    "at": "00:02.9",
+    "shows": "Wide shot, the same framing. He faces the camera more directly and is slightly closer to it."
+   },
+   {
+    "at": "00:05.8",
+    "shows": "Close-up of his face and shoulders, looking off to the left and speaking."
+   },
+   {
+    "at": "00:08.8",
+    "shows": "Close-up, slightly different framing. He keeps talking, and a hand is just visible at the bottom edge."
+   },
+   {
+    "at": "00:11.7",
+    "shows": "Wide shot again. He gestures with both hands over the laptop."
+   },
+   {
+    "at": "00:14.6",
+    "shows": "Wide shot. He turns his head to the left and speaks."
+   },
+   {
+    "at": "00:17.5",
+    "shows": "Tight close-up. He gestures with both hands at the bottom of the frame."
+   },
+   {
+    "at": "00:20.4",
+    "shows": "Tight close-up. He is mid-speech with his hands raised."
+   },
+   {
+    "at": "00:23.3",
+    "shows": "White background with the black hexagonal Cursor logo mark centered."
+   },
+   {
+    "at": "00:26.2",
+    "shows": "White background with the logo mark and the wordmark \"CURSOR\" centered."
+   }
+  ]
+ },
+ "media/cursor/review-agent-work-faster-1594766782215046.mp4": {
+  "frames_seen_ms": [
+   0,
+   3082,
+   6164,
+   9246,
+   12328,
+   15411,
+   18493,
+   21575,
+   24657,
+   27740
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the olive-sweater man speaks, since the transcript has no speaker labels. Anything shown on the laptop screen, as it is never visible. What happens between the sampled frames, including the exact cut points. The ad copy and CTA (\"Open the starter exercise\") do not appear as on-screen text in the sampled frames.",
+  "on_screen_text": [
+   "CURSOR"
+  ],
+  "people_and_setting": "Two men indoors. The first, in an olive green sweater, sits at a wooden table with a framed map-like picture and a chalkboard with diagrams behind him (0:00-0:03). The second has dark curly hair and a navy sweater with a white undershirt. He is shown in close-up against a grey wall and in wider shots at a wooden table with a laptop, with a chalkboard and framed pictures behind him. In the later frames he looks off to the side, apparently toward someone off-screen.",
+  "product_visibility": "No Cursor software interface appears in any sampled frame. A closed laptop (Apple logo visible on the lid) is in the foreground of the wider shots at 0:09, 0:15, 0:21 and 0:24. The Cursor logo, a black hexagonal cube mark with the wordmark, appears alone on a white end card at 0:27.7.",
+  "spoken_lines": [
+   "00:00.0-00:03.3 So agents can now use a computer, what changes?",
+   "00:03.3-00:05.8 You do a lot of firing tasks off.",
+   "00:05.8-00:09.1 So instead of planning the work that you're going to do",
+   "00:09.1-00:11.3 in smaller chunks, you can just do more,",
+   "00:11.3-00:12.8 and you can fire these tasks off.",
+   "00:12.8-00:14.3 And we'll have four of these running.",
+   "00:14.3-00:16.2 We'll split it across different models.",
+   "00:16.2-00:18.9 And when they come back, they're coming back with a demo.",
+   "00:18.9-00:21.4 So you can actually quickly scan through those demos",
+   "00:21.4-00:23.8 and see which one got the closest to the idea",
+   "00:23.8-00:25.1 that you had in your head."
+  ],
+  "summary": "Vertical interview-style video. It opens on a man in an olive sweater seated at a wooden table, looking off-screen. It then cuts between close-ups and wider shots of a dark-haired man in a navy sweater talking, with a closed laptop in front of him. It ends on a white end card with the Cursor logo. The audio is conversational speech about agents running tasks across multiple models and returning demos.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Man in olive sweater at a wooden table, head turned down and to the side, with a framed picture and chalkboard behind him."
+   },
+   {
+    "at": "00:03.1",
+    "shows": "Same man and framing, looking off to the side and slightly smiling."
+   },
+   {
+    "at": "00:06.2",
+    "shows": "Close-up of a dark-haired man in a navy sweater against a grey wall, eyes nearly closed, speaking."
+   },
+   {
+    "at": "00:09.2",
+    "shows": "Wider shot of the navy-sweater man behind a closed laptop, chalkboard to the left, speaking."
+   },
+   {
+    "at": "00:12.3",
+    "shows": "Close-up of the same man, looking down, speaking."
+   },
+   {
+    "at": "00:15.4",
+    "shows": "Wider shot behind the laptop, with a framed picture at the upper right, speaking."
+   },
+   {
+    "at": "00:18.5",
+    "shows": "Close-up in profile, looking to the left."
+   },
+   {
+    "at": "00:21.6",
+    "shows": "Wider shot behind the laptop, head turned in profile to the left."
+   },
+   {
+    "at": "00:24.7",
+    "shows": "Same wide shot, head in profile and mouth slightly open."
+   },
+   {
+    "at": "00:27.7",
+    "shows": "White end card with the black Cursor logo centred."
+   }
+  ]
+ },
+ "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4": {
+  "frames_seen_ms": [
+   0,
+   5501,
+   11002,
+   16503,
+   22004,
+   27505,
+   33006,
+   38507,
+   44008,
+   49510
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including motion, transitions and how the Camera Control button is demonstrated. No speech was detected, and music or sound cannot be judged from the frames. No on-screen text mentions compatibility, a price or the 'Shop now' CTA, which appears only in the ad metadata. The case's exact model and compatible iPhone models are not stated in the frames. The burgundy case at 00:33.0 and the tan case at 00:27.5 appear to have a kickstand, but how it works is not shown in these frames.",
+  "on_screen_text": [
+   "Daily Objects (printed on case edges, 00:27.5 and 00:38.5)",
+   "DO logo (on cases at 00:16.5, 00:33.0, 00:44.0; centred on end card at 00:49.5)"
+  ],
+  "people_and_setting": "No people. Product renders of phone cases on a plain light grey/white studio background.",
+  "product_visibility": "The product is visible in every frame except the first (black) and last (logo only). Cases are shown in burgundy, black/charcoal, tan and navy. Shots include the camera cutout (00:05.5), a side button (00:11.0), the back with DO logo (00:16.5), a stack (00:22.0), a kickstand (00:27.5, 00:33.0) and the case edges (00:38.5). The Camera Control button named in the ad copy may be what is shown at 00:11.0, but this is not confirmed on screen.",
+  "spoken_lines": [],
+  "summary": "Vertical product video with no speech. It opens on black, then shows close-ups of a burgundy leatherette phone case (camera cutout, side button), black and burgundy cases side by side with DO logo, and a stack of cases in several colours. Later frames show a tan case with a kickstand, a burgundy case back with a grey kickstand bar, 'Daily Objects' printed on case edges, and tilted cases in several colours. It ends on a DO logo on a pale background.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Fully black frame."
+   },
+   {
+    "at": "00:05.5",
+    "shows": "Close-up of a burgundy leatherette case with three camera cutouts."
+   },
+   {
+    "at": "00:11.0",
+    "shows": "Side view of the burgundy case with a raised, elongated button on the edge."
+   },
+   {
+    "at": "00:16.5",
+    "shows": "Black case (top) and burgundy case (bottom) seen from the back, with DO logo on a circular element."
+   },
+   {
+    "at": "00:22.0",
+    "shows": "Vertical stack of case backs in grey, burgundy, tan and navy, with camera cutouts."
+   },
+   {
+    "at": "00:27.5",
+    "shows": "Tan case edge with 'Daily Objects' printed vertically and a grey flat panel or kickstand angled open."
+   },
+   {
+    "at": "00:33.0",
+    "shows": "Burgundy case back with a grey bar carrying the DO logo near the bottom."
+   },
+   {
+    "at": "00:38.5",
+    "shows": "Four case edges in grey, navy, burgundy and tan arranged in a pinwheel, each printed 'Daily Objects'."
+   },
+   {
+    "at": "00:44.0",
+    "shows": "Cases in tan, grey, burgundy and navy tilted and overlapping, seen from the front."
+   },
+   {
+    "at": "00:49.5",
+    "shows": "Black DO logo centred on a pale background."
+   }
+  ]
+ },
+ "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the cases fit specific iPhone models, since no model names appear in the images. Price, offer, CTA or landing page (the CTA field is null; the ad copy only tells viewers to check their iPhone model and pick a colour). Whether the slides were designed to be swiped in this order beyond the order given. The product names of the accessories in slide 7. The brand name is not spelled out anywhere, only the DA logo.",
+  "on_screen_text": [
+   "Stack Leatherette",
+   "A Finer Way To Stack",
+   "Simply Timeless",
+   "A Refined Silhouette of Rich Leatherette.",
+   "Elevated Protection",
+   "Raised Camera Bezel For Everyday Protection.",
+   "Always In Control",
+   "Intuitive Camera Control For Effortless Interaction.",
+   "Matte Glass",
+   "Metal Frame",
+   "Silicone",
+   "Printed Circuit Board",
+   "Silicone Coating",
+   "Do More With Stack",
+   "Mix. Match. Make It Yours!",
+   "DA logo (top right on slides 1, 2, 4, 5, 7; small on case backs)"
+  ],
+  "people_and_setting": "Slides 1, 2, 4, 5 and 7 are 3D-rendered product graphics on a light grey or white background. Slide 3 shows a woman in a black blazer and dark clothing, seated, holding a red case, with her face partly cropped. Slide 6 shows a person from the torso down, in an olive-grey suit and black boots, seated on a red stool and holding a black case against a plain grey studio backdrop. Slide 8 shows three cases lying on a red round table against a pale background.",
+  "product_visibility": "The product is visible on every slide. Slides 1, 2, 4, 5, 7 and 8 show it clearly. Slide 1 shows four colours (navy, red, tan, black) with a DA logo on the back. Slide 2 shows a navy case with a separate shell and side buttons. Slide 4 is a macro of a tan case's raised camera bezel. Slide 5 shows a red case corner with an exploded button diagram. Slides 3 and 6 show the product held, in red and black respectively. Slide 7 shows navy, red, tan and black cases with accessories: a green lanyard, a blue stand tab, an orange ring grip and a card wallet. Slide 8 shows navy, red and black cases.",
+  "spoken_lines": [],
+  "summary": "Eight-image carousel for DailyObjects Stack Leatherette phone cases. It opens with a fanned array of cases in navy, red, tan and black (slide 1), then shows a navy case close-up (2), a woman holding a red case (3), a tan camera bezel close-up (4), an exploded diagram of the button/camera-control layers (5), a person holding a black case while seated on a red stool (6), a lineup of cases with accessories (7), and three cases on a red table (8)."
+ },
+ "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The phone model, the exact logo text and the case's texture or material can't be confirmed from the image. The image has no on-screen text, price or CTA. Other colour options aren't shown. The ad copy comes from metadata, not from the image.",
+  "on_screen_text": [],
+  "people_and_setting": "One person, face partly cropped (only lower face visible), dark hair, wearing a black blazer, dark brown top, dark trousers, a ring and a wristwatch with a brown leather strap. Seated or reclining against a plain light grey background with a muted, studio-like look.",
+  "product_visibility": "The burgundy phone case is held at center-left and is the brightest colour in the frame. The back of the case, camera cutout and small round perforations are clearly visible. A small logo mark sits at the bottom left of the case and is too small to read with certainty. The case's material (leatherette) can't be confirmed from the image.",
+  "summary": "A still, portrait-format photo of a person in a black blazer and dark top and trousers, reclining and looking down. One hand holds up a burgundy/maroon phone case on a phone, back facing the camera, showing three camera cutouts and a row of round dots. The other hand rests in the lap."
+ },
+ "media/draftkings/battle-royale-app-1697032385453118.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image doesn't show how the Battle Royale format works or what the app looks like. The \"Install Now\" CTA and the ad copy come from the ad metadata and don't appear in the image. The disclaimer text is small, and I can't be sure I read every character correctly.",
+  "on_screen_text": [
+   "INTRODUCING",
+   "BATTLE ROYALE",
+   "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+   "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+   "DRAFT KINGS",
+   "Official Daily Fantasy Partner of the NFL"
+  ],
+  "people_and_setting": "No people. Abstract dark scale-textured background with orange highlights.",
+  "product_visibility": "The product is the Battle Royale format, shown only as a title logo in the center of the frame. No app screen or interface is shown. The DraftKings and NFL logos are small, at bottom right.",
+  "summary": "A vertical still image with a dark textured background resembling scales, with orange glow at the edges. An orange banner near the top reads \"INTRODUCING\". Below it is the \"Battle Royale\" logo in white italic type with an orange crown and orange bracket accents. At the bottom are responsible-gambling disclaimers and the DraftKings and NFL logos."
+ },
+ "media/draftkings/football-season-app-1321092556798997.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Small text in the screenshot (player positions, ownership percentages, team details) is too small to read reliably. The ad's CTA button 'Install Now' is not part of the image; it comes from the metadata. Nothing can be said about how the image appears in placements.",
+  "on_screen_text": [
+   "DRAFT KINGS",
+   "NFL",
+   "Official Daily Fantasy Partner of the NFL",
+   "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+   "Could your lineup be next? Play for BIG weekly prizes.",
+   "Winning lineup for NFL Play-Action contest",
+   "WINNING LINEUP!",
+   "NFL $700K Play-Action Contest",
+   "RANK 1",
+   "WINNING $50,000",
+   "PLAYER",
+   "FPTS",
+   "J.Winston $4,800 29.74",
+   "A. Jones Sr. $6,800 22.70",
+   "D. Swift $6,200 17.30",
+   "C. Watson $5,400 35.30",
+   "M. Nabers $5,500 32.10",
+   "M. Golden $5,700 23.30",
+   "FANTASY POINTS 243.64",
+   "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+   "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+   "*Prize won in an NFL Classic contest on 10/11/26. As of 10/11/26, the average net winnings for NFL Classic contests with a $3 entry fee over the last 30 days is $0.47. Past performance is not an indicator of future results. See https://www.draftkings.com/average-results for details on average results."
+  ],
+  "people_and_setting": "No people are shown. The setting is a dark black graphic background with faint football field yard lines and hash marks.",
+  "product_visibility": "The product is shown as a phone-style app screenshot at right, mid-upper frame. It shows a contest leaderboard with player rows, salaries, fantasy points and a total of 243.64. The text is small but mostly legible. The DraftKings logo is at top left.",
+  "summary": "A vertical still on a dark football-field background. At top left are the DraftKings and NFL logos with the line 'Official Daily Fantasy Partner of the NFL'. A headline says a player won $50,000 with one $3 lineup. At right is a phone-style screenshot of a winning NFL Play-Action contest lineup with a 'WINNING LINEUP!' badge. Gambling-help and eligibility fine print runs along the bottom."
+ },
+ "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "This is a still, so there is no motion, audio or sequence. The sandwich filling cannot be confirmed as bacon, egg and cheese. The cup size and the hash browns from the ad copy are not visible. No CTA appears in the image. The image does not show whether the post is an app-linked or sponsored one.",
+  "on_screen_text": [
+   "trying Dunkin’s $6 Meal Deal",
+   "DUNKIN’ (on the coffee cup)",
+   "DUNKIN’ (partly visible on the sandwich wrap)"
+  ],
+  "people_and_setting": "One man with short dark hair and a beard, wearing a light blue t-shirt and a silver chain necklace. He is outdoors in front of cream-colored paneled doors. His eyes are directed down at the sandwich and his mouth is slightly open.",
+  "product_visibility": "Both products are in the foreground and clearly visible. On the left is a croissant sandwich with a white filling, partly in a Dunkin'-branded paper wrap. On the right is an iced coffee in a clear cup with the Dunkin' logo in white vertical text and an orange straw. Hash browns are not visible. The bacon, egg and cheese contents cannot be confirmed from the image.",
+  "summary": "A still, vertical image of a young man with dark hair and a beard looking down at a croissant breakfast sandwich in a Dunkin' paper wrap, held in his left hand. In his right hand he holds a Dunkin' iced coffee in a clear cup with an orange straw. A caption overlaid at the center reads \"trying Dunkin's $6 Meal Deal\"."
+ },
+ "media/flipkart/apparel-first-order-2747340085716616.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image is a still, so there is no motion or audio. The ad copy mentions a first-order offer and PIN code delivery, but none of this appears in the image. Product price, model and size cannot be told. Whether the logo is on-screen text or just a garment mark is not stated.",
+  "on_screen_text": [
+   "NIKE (small logo text on the polo chest)"
+  ],
+  "people_and_setting": "One young man with short twisted/curly hair, shown from head to mid-thigh, in a studio-style shot against a plain white background.",
+  "product_visibility": "The black Nike polo shirt is the central subject and fully visible in the frame, with the logo legible on the chest. The trousers are partly visible at the bottom.",
+  "summary": "A still product photo of a young man against a plain white/light grey background, wearing a black short-sleeve polo shirt with a small white Nike swoosh logo on the chest and dark checked trousers. He looks off to the left with one hand in his pocket. No overlaid text, price, or Flipkart branding appears in the image."
+ },
+ "media/flipkart/pet-accessory-first-order-4829636330599991.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image has no branding or logo, so the product's name, size, material and price cannot be read from it. It does not show what the disc is used for. The ad copy mentions a home item and a first-order offer, but the image itself shows neither. How the image appears with the ad text and CTA in the placement is unknown.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Plain white background, product-only shot.",
+  "product_visibility": "The product fills most of the frame, centred and clearly visible. It is a red twist-style disc with a white lower edge, footprint-shaped dotted textures, grey magnet-like studs and a central circular hub. Nothing in the image shows a pet accessory, though the file name says pet-accessory.",
+  "summary": "A still product photo of a red circular disc with a white base, shown at an angle on a white background. The top has raised dotted footprint patterns and several small grey round studs, with a round centre piece. No people, text or graphics are overlaid."
+ },
+ "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image doesn't show the £5,000 Plug-in Van Grant, which appears only in the ad copy and not in the image. The van's model can't be confirmed from the visuals alone, only from the text. The image also doesn't show the business type, the contents of the boxes, or the location.",
+  "on_screen_text": [
+   "CLOCK IN, FULLY CHARGED",
+   "Discover more today",
+   "ALL-ELECTRIC FORD E-TRANSIT® CUSTOM™",
+   "READY SET Ford™"
+  ],
+  "people_and_setting": "Two women stand at the open rear of a van on a city street beside a building with a doorway. One has dark hair and wears a dark vest over a maroon top. The other has her hair tied back and wears a white t-shirt, an apron and jeans. They are handling a box or tray between them. The van's cargo area is lit and holds shelves and blue and white boxes. The ground has yellow road markings.",
+  "product_visibility": "The van is on the left of the photo. It is silver with both rear doors open and a red tail light visible, and it is partly cropped by the frame edge. The text names it as the all-electric Ford E-Transit Custom. No Ford badge is legible on the vehicle. The Ford logo appears at bottom right.",
+  "summary": "Square still ad. The top half is a photo of two people unloading boxes from the lit rear cargo area of a silver van with its doors open, on a street at dusk or night. The bottom half is a black panel with a large blue headline, a white subline, the product name and a Ford 'Ready Set Ford' logo lockup."
+ },
+ "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The badge text is tiny and only partly legible, so the lines beneath 'What Car?' and the exact award wording are uncertain. The 'Book Now' CTA and the ad copy come from the metadata, not from the image. Nothing can be said about the Ranger's real specification beyond what the text states.",
+  "on_screen_text": [
+   "DO MORE. BOOK A 72HR TEST DRIVE.",
+   "FORD RANGER® PLUG-IN HYBRID",
+   "READY SET Ford",
+   "Colour coded door handles not UK specification",
+   "2026 Ford Ranger PHEV",
+   "WHAT CAR? VAN OF THE YEAR AWARDS 2026"
+  ],
+  "people_and_setting": "No people visible. Outdoor mountain scene with mist, green slopes and wet ground.",
+  "product_visibility": "The orange Ford Ranger double-cab pickup is the main subject in the upper part of the frame, shown at a three-quarter front view, fully visible and in focus. It sits on wet ground with a reflection below it. The text says it is the Ranger Plug-In Hybrid.",
+  "summary": "A vertical still: the top portion is a photo of an orange Ford Ranger pickup parked on a wet, reflective surface in front of misty green mountains under a grey sky. Below it on a black background is a blue headline, then the vehicle name and a 'Ready Set Ford' logo, with a small disclaimer underneath. Two award badges sit at the left edge of the photo."
+ },
+ "media/github/automate-release-notes-1123269653856922.mp4": {
+  "frames_seen_ms": [
+   0,
+   1316,
+   2633,
+   3950,
+   5266,
+   6583,
+   7900,
+   9216,
+   10533,
+   11850
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The tiny UI text (form fields, prompt wording, command steps, release-note bullets) is mostly illegible at this resolution. The CTA 'Download' and the ad copy come from metadata, not from the frames. Nothing between sampled frames is known. The audio has no speech, and music or sound effects can't be determined.",
+  "on_screen_text": [
+   "GITHUB COPILOT APP",
+   "Put repetitive work on auto-repeat.",
+   "Set up automations",
+   "New automation",
+   "Start automating",
+   "Release notes draft — August 17–21, 2026"
+  ],
+  "people_and_setting": "No people. The setting is a light app-window UI (macOS-style window controls, left sidebar, main pane) on a pastel purple-green gradient background, with a mouse cursor.",
+  "product_visibility": "The Copilot app UI is visible in every frame. At 00:02.6 it is zoomed in and legible. In other frames most UI text is too small to read. It shows the Automations page, a New automation form with a green Create button, an automation detail page, and a generated release-notes draft with bulleted sections. No logo is legible beyond the 'GITHUB COPILOT APP' label.",
+  "spoken_lines": [],
+  "summary": "A square, silent screen-recording style ad for the GitHub Copilot app. It opens on an Automations screen with a 'Set up automations' empty state, then zooms to the 'New automation' button, where a cursor clicks. A form fills in, a saved automation page opens, and an output of generated release notes appears. From 00:01.3 a headline sits above the app UI.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Label 'GITHUB COPILOT APP' with a green block cursor. Below, the Automations page with 'Set up automations', a green 'Start automating' button, a 'New automation' button top right, and a cursor."
+   },
+   {
+    "at": "00:01.3",
+    "shows": "Headline 'Put repetitive work on auto-repeat.' appears. The view zooms in on the empty state and the New automation button."
+   },
+   {
+    "at": "00:02.6",
+    "shows": "Close zoom: the cursor is on the green 'New automation' button. The text 'Set up automations' is partly legible."
+   },
+   {
+    "at": "00:03.9",
+    "shows": "Zoomed out. A 'New automation' dialog is open with name, trigger, time of day, day of week, run-in-cloud toggle, prompt field, and Cancel and Create buttons."
+   },
+   {
+    "at": "00:05.3",
+    "shows": "The dialog's name and prompt fields are filled in. The cursor is in the prompt area."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "The dialog has closed. An automation detail page shows a short prompt text block at upper right."
+   },
+   {
+    "at": "00:07.9",
+    "shows": "A response begins below the prompt, with a line of text and a command-like step."
+   },
+   {
+    "at": "00:09.2",
+    "shows": "More steps and a paragraph of response text have been added."
+   },
+   {
+    "at": "00:10.5",
+    "shows": "A release-notes draft appears with a dated heading and bulleted sections."
+   },
+   {
+    "at": "00:11.8",
+    "shows": "The release-notes draft is more fully populated. The headline remains on screen."
+   }
+  ]
+ },
+ "media/github/one-patch-every-repo-1029248403561261.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The clip has no speech, and the machine transcript found none, so music or sound cannot be described. Anything between the sampled frames is unknown, including cursor and typing motion and how long the sessions take to run. The app's table of branch names and build results is too small to read. No end card, CTA button, or brand logo outside the app UI appears in the sampled frames. The ad copy and the 'Download' CTA come from metadata, not from the frames.",
+  "on_screen_text": [
+   "GITHUB COPILOT APP",
+   "A single change, scaled across the stack.",
+   "Ask anything, paste a URL, type / for commands, # for issues & @ for files",
+   "Interactive",
+   "GPT-5.6 Sol",
+   "Medium • 400k",
+   "Select repositories",
+   "New worktree",
+   "main",
+   "Up next",
+   "Recently updated pull requests and issues across your connected repos.",
+   "View all",
+   "Replace static GitHub logo with waving octocat in session empty state #4705",
+   "Harden invertocat home UI coupling contract #5776",
+   "skip-changelog",
+   "github/github-app · RodBotas · 1 hour ago +41 -8",
+   "github/github-app · RodBotas · 1 day ago +811 -124",
+   "Chat",
+   "github/release-dashboard",
+   "github/release-api",
+   "Add saved views",
+   "Add saved views to the release dashboard. Let users save, rename, and delete views. Make frontend and backend changes, add tests, and land t[yped text cut off]",
+   "2 repositories  Starts an /orchestrate session on the selected repositories.",
+   "Add project",
+   "Saved dashboard views",
+   "Share as secret gist",
+   "Orchestrate",
+   "I'll coordinate the feature across both repositories and start a separate implementation session for each one.",
+   "Created sessions for Release Dashboard and Release API. Both implementations are now running in parallel.",
+   "The dashboard and API changes are complete on separate branches and ready for review.",
+   "Saved views are complete across both repositories. Release API adds the new endpoints and storage, while Release Dashboard adds the full saved-view experience. Both changes include tests and are ready to land.",
+   "Saved views UI",
+   "Saved views API",
+   "Create PR",
+   "Changes +225 -17",
+   "Added the saved-view selector and actions to save, open, rename, and delete views. Included loading, error, and empty states, plus tests for the new experience.",
+   "Added authenticated APIs to create, list, rename, and delete saved views, included validation, authorization, storage, and endpoint tests.",
+   "Sessions",
+   "Pinned",
+   "Home",
+   "My work",
+   "Automations",
+   "Customize",
+   "Search",
+   "Rod Botas"
+  ],
+  "people_and_setting": "No people on screen. The frames show a desktop app window with the Copilot app UI in a light theme, set on a pastel purple and green gradient with a dotted pattern. A mouse cursor is visible. The user name 'Rod Botas' appears in the sidebar.",
+  "product_visibility": "The GitHub Copilot app UI is on screen for the whole clip. At 00:00.0 it is shown small in a window. From 00:01.7 to 00:06.6 it is cropped and enlarged. From 00:08.3 to 00:11.6 it is back in a small window. At 00:13.2 and 00:14.9 it is zoomed in and the text is legible. The GitHub logo appears in the app's empty state.",
+  "spoken_lines": [],
+  "summary": "A vertical screen-recording ad for the GitHub Copilot app. A cursor opens the repository picker and selects two repos (release-dashboard, release-api). A prompt is typed asking for saved views on the release dashboard. The app then starts two sessions, one per repo, and reports the results. The last frames zoom in on the 'Saved views UI' and 'Saved views API' sessions, each with a summary of its changes.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Label 'GITHUB COPILOT APP' with a green block cursor above a small app window showing the home screen with the GitHub logo and an 'Up next' list."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Headline 'A single change, scaled across the stack.' appears. The view is zoomed on the prompt box, and the cursor points at 'Select repositories'."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "A repo dropdown is open with Chat, github/release-dashboard (checked) and github/release-api. The cursor is on release-api."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "The prompt box shows 'Add saved views' being typed. The footer reads '2 repositories Starts an /orchestrate session on the selected repositories.'"
+   },
+   {
+    "at": "00:06.6",
+    "shows": "The prompt has grown to a longer request about saved views on the release dashboard, with frontend and backend changes and tests. It is cut off mid-word."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Zoomed out. A new session 'Saved dashboard views' opens with the submitted prompt and an 'Orchestrate' tag."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Sub-sessions 'Saved views UI' and 'Saved views API' are listed in the sidebar. The chat says sessions were created and are running in parallel."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "A table of repository, branch and result appears, followed by a summary that both changes are complete and ready to land."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Zoomed in on the 'Saved views UI' session. The transcript has a summary of the UI changes, a 'Changes +225 -17' tab, a 'Create PR' button and a code diff at the right."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "The 'Saved views API' session is selected. Its summary describes the authenticated APIs. The Changes tab shows +88 -21 and a diff is visible at the right."
+   }
+  ]
+ },
+ "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The drink names, prices and flavours are not shown. No Gong cha logo or CTA appears in the image. Whether the cookie is a specific brand cannot be confirmed. The image may be a preview frame of a video, which cannot be told from this still. The ad copy is supplied as metadata only and is not in the image.",
+  "on_screen_text": [
+   "Mint"
+  ],
+  "people_and_setting": "No people. Studio-style tabletop scene on a glossy light teal surface with soft shadows. Props: a teal glitter ornament, a stack of sandwich cookies with one open to show the cream, a red ribbon, a red paper honeycomb tree or fan, a blue star ornament, a red ball ornament and fresh mint leaves.",
+  "product_visibility": "Three drinks are centred and in sharp focus. Back left is a tall glass with a white cream top and cookie crumbs. Right is a tall glass with a mint-green whipped or blended top and cookie crumbs. Front left is a short glass of iced mint milk tea with dark pearls at the bottom. No cup branding or logo is legible.",
+  "spoken_lines": [],
+  "summary": "A vertical still on a pale teal background shows three pale mint-green drinks arranged in a triangle under a blue script \"Mint\" with a small red star. Two tall glasses are topped with crushed chocolate cookie. A shorter glass at the front holds ice and dark tapioca pearls. Christmas props and cookies are scattered around the drinks.",
+  "timeline": []
+ },
+ "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the image is a frame from a video or animation, and whether the lights are animated. Which exact device model it is. The ad copy (\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp\", CTA \"Learn more\") is supplied as metadata and not visible in the image. Any audio.",
+  "on_screen_text": [
+   "You're glowing",
+   "10:01 AM"
+  ],
+  "people_and_setting": "No people. Abstract rendered studio-style setting with a dark maroon left panel and a salmon pink right panel.",
+  "product_visibility": "The product (apparently a Pixel phone, shown as a black rounded-rectangle display with a bronze frame) fills most of the frame, large and centered. No Pixel or Google logo or product name is legible in the image. The HiLight glow effect is shown as the teal oval.",
+  "summary": "Vertical still showing a close-up of a dark, curved-corner phone screen (Pixel-style camera bar/edge in bronze and copper tones) against a split maroon and pink background. Four vertical oval lights run across the screen, the rightmost bright teal and the others dim purple. A green WhatsApp-style message bubble overlaps the lower screen edge reading \"You're glowing\" with time 10:01 AM and blue double check marks."
+ },
+ "media/hersheys/creme-bars-15s-1419606686685883.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames. The flavor names on the bars beyond 'Affogato' can't be read, and Salted Caramel appears only in the machine transcript. The audio has no music or sound description beyond the transcript. No CTA button or retailer text appears in the frames; 'Shop Now' and the ad copy come from the metadata only.",
+  "on_screen_text": [
+   "HERSHEY'S (on bar wrapper, 00:00.0 and 00:06.6)",
+   "NEW",
+   "HERSHEY'S",
+   "Creme Bars",
+   "Hershey's (on bar wrappers in end card)",
+   "Affogato (on right bar, partly legible)"
+  ],
+  "people_and_setting": "Inside a subway car and on a station platform. People shown: a blonde woman with glasses in a yellow top; a woman with dark bangs in a black studded jacket; a bald bearded man with glasses holding a bar next to a woman in a red top; a woman with long dark curly hair in a teal top and black jacket on the platform; background commuters including a man in a denim jacket. Two manicured hands hold bars in the end card.",
+  "product_visibility": "A Hershey's bar is in the woman's bag at 00:00.0 and she bites a chocolate bar at 00:01.7. The man holds a Hershey's wrapper at 00:06.6. The product is clearest from 00:11.6 to 00:14.9, where two Creme Bars are held up on either side of the logo text. The right bar is purple and cream with 'Affogato' script. The left bar's flavor text is too small to read.",
+  "spoken_lines": [
+   "00:02.4–00:14.7 (machine transcript): \"New Hershey Salted Caramel and Ophogato Crem bars.\""
+  ],
+  "summary": "A vertical ad set on a subway train and platform. A blonde woman in a yellow top pulls a Hershey's bar from her bag and bites it, then several stylish riders dance and pose, including a woman in a black jacket and another on the platform in teal. The clip ends on an end card with two hands holding Creme Bars over a blurred passing train, with the text 'NEW HERSHEY'S Creme Bars'.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Blonde woman with glasses in a yellow top on a subway train, taking a Hershey's bar out of her black bag."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Close-up of her biting a chocolate bar partly unwrapped from foil."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Same woman standing in the train, holding a pole and a hand up in a gesture, with a commuter behind her."
+   },
+   {
+    "at": "00:04.9",
+    "shows": "Woman with dark bangs in a black studded jacket and white top holds an overhead rail and poses. Other riders are behind her."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Bald bearded man holds up a Hershey's bar beside a smiling woman in a red top."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Upside-down overhead shot of the dark-haired woman with her hands raised near a pole."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Woman with long dark curly hair in a teal top and black jacket stands on a tiled subway platform. A sign above is partly legible."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "End card: two hands hold Creme Bars against a blurred train. Text 'NEW HERSHEY'S Creme Bars'."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Same end card with the background train blur changing."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Same end card, held to the end."
+   }
+  ]
+ },
+ "media/hersheys/creme-bars-6s-1071196952278470.mp4": {
+  "frames_seen_ms": [
+   0,
+   660,
+   1320,
+   1980,
+   2640,
+   3300,
+   3960,
+   4620,
+   5280,
+   5940
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The video has no visible price and no on-screen call-to-action text. The ad's CTA, 'Shop Now', is metadata and doesn't appear in these frames. Frames cannot show what happens between samples, such as how the cuts are made. The frames also can't confirm the sung or spoken wording, because the transcript is machine-generated and may contain errors. The audio's music and any sound effects can't be identified.",
+  "on_screen_text": [
+   "HERSHEY'S",
+   "Salted Caramel Creme",
+   "milk chocolate with salted caramel creme filling",
+   "KING SIZE",
+   "Affogato",
+   "milk chocolate with espresso flavored caramel and vanilla creme filling",
+   "NEW",
+   "HERSHEY'S",
+   "Creme Bars"
+  ],
+  "people_and_setting": "Close shots show a single hand and forearm with long decorated nails: black and white nails on the first bar, lavender nails on the second. The background is a blurred subway interior with an American flag partly visible. From 03:3 onward, several young women dance inside a subway car, holding the overhead bars and posing. They wear a teal top, a red dress, a yellow crop top, a black blazer and a white top with a studded belt.",
+  "product_visibility": "Both bars are clear and in the foreground from 00:00 to about 02:6. The first is Salted Caramel Creme (00:00–00:7). The second is Affogato (01:3–02:6). Packaging text is legible. No bar appears from 03:3 to the end, which shows only the 'NEW HERSHEY'S Creme Bars' title text.",
+  "spoken_lines": [
+   "00:00.0–00:02.6 (machine transcript): \"New Hershey Salted Caramel and Ophogato Crem bars.\"",
+   "00:02.6–00:05.6 (machine transcript): \"I love you, you love me, it's Hershey's We We\""
+  ],
+  "summary": "A hand with decorated nails holds up a Hershey's Salted Caramel Creme king size bar against a blurred subway-car background, then a hand holds up the Affogato bar in the same way. The video then cuts to young women dancing in a subway car, and ends with a 'NEW HERSHEY'S Creme Bars' logo lockup over the dancers.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Hand holds up the Salted Caramel Creme bar in front of a blurred subway background with a flag."
+   },
+   {
+    "at": "00:00.7",
+    "shows": "Same bar, with the background blurred by motion."
+   },
+   {
+    "at": "01:3",
+    "shows": "The Affogato king size bar is held up by a hand with lavender nails, with motion blur behind it."
+   },
+   {
+    "at": "01:9",
+    "shows": "Affogato bar held steady, with a blurred background."
+   },
+   {
+    "at": "02:6",
+    "shows": "Affogato bar still held up, with a blurred background streaking sideways."
+   },
+   {
+    "at": "03:3",
+    "shows": "Wide shot inside the subway car: three women stand with their arms raised to the overhead bars."
+   },
+   {
+    "at": "03:9",
+    "shows": "Closer shot of two women posing and holding poles in the subway car."
+   },
+   {
+    "at": "04:6",
+    "shows": "Women in the subway car, with the text 'NEW HERSHEY'S Creme Bars' overlaid."
+   },
+   {
+    "at": "05:2",
+    "shows": "Same scene and text overlay, with the women moving."
+   },
+   {
+    "at": "05:9",
+    "shows": "Three women face the camera in the subway aisle, with the text overlay still in place."
+   }
+  ]
+ },
+ "media/ikea/free-kit-family-context-1336231831609815.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "This is a still image, so there is no motion or audio. The dresser's model and whether it is an IKEA product cannot be told from the image. The anchoring kit is not shown. The ad copy and the 'Learn More' CTA come from the metadata and do not appear in the image.",
+  "on_screen_text": [
+   "Anchoring furniture keeps homes safer"
+  ],
+  "people_and_setting": "An adult woman with a serious expression, wearing a red cardigan, a floral top, maroon pants and a gold necklace. She stands center-right and holds a drill across her chest. A young child in a striped brown top sits on the floor at lower left with toy blocks. The setting is a plain gray room with a white multi-drawer dresser and a small lit lamp.",
+  "product_visibility": "A white multi-drawer dresser is at left-center, partly covered by the woman and the child. No IKEA logo, product name or anchoring kit is visible. The drill is the most prominent object.",
+  "summary": "A vertical still image shows a woman in a red cardigan standing with arms crossed, holding a black cordless drill, in front of a white dresser with a lamp on top. A toddler sits on the floor at lower left playing with colorful blocks. White headline text sits at the top."
+ },
+ "media/ikea/wall-anchoring-dresser-1642332730796213.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The brand logo is not visible in the image. Whether the dresser is actually falling or is staged or edited cannot be told from a still. The dresser model name cannot be read. Ad copy and CTA (\"Learn More\") come from metadata, not the image.",
+  "on_screen_text": [
+   "Anchoring furniture keeps homes safer"
+  ],
+  "people_and_setting": "One woman with short dark hair, wearing a red cardigan, a blue and pink floral top, maroon trousers and black shoes. She stands on the right with one arm extended toward the dresser and the other hand raised with her index finger up, looking at the camera. The setting is a plain light grey studio background and floor.",
+  "product_visibility": "The white multi-drawer dresser is large and centred-left, fully visible. It tilts forward with several drawers open, showing clothes and a pink blanket. A stuffed toy, lamp, plant and framed photo sit on top. No anchoring hardware or brand logo is visible.",
+  "summary": "A vertical still shows a woman in a red cardigan standing beside a white dresser that is tilting forward with its drawers pulled open. A stuffed toy, lamp, plant and picture frame sit on top. A headline in white text is at the top."
+ },
+ "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image doesn't show whether the chest is actually tipping or is staged or edited. The brand name does not appear in the image and comes only from the file path and metadata. The ad copy and CTA in the metadata (\"Learn More\") are not part of the image. The image doesn't show the product model.",
+  "on_screen_text": [
+   "Anchoring furniture keeps homes safer"
+  ],
+  "people_and_setting": "One woman with short dark hair, wearing a red cardigan, a blue and pink floral top, a necklace, maroon trousers and black shoes. She stands on the right against a plain light grey studio backdrop. Her expression is serious and she holds up her index finger.",
+  "product_visibility": "A white multi-drawer chest of drawers fills the left and centre of the frame. It is tilted as if tipping forward, with the top three or four drawers open. It holds a plush toy, a lamp, a framed photo, a dried-flower arrangement, a green glass object and folded textiles. It is clearly visible. No wall anchor or hardware is shown, and no IKEA logo is visible in the image.",
+  "summary": "A vertical still shows a woman in a red cardigan standing beside a white chest of drawers that tilts forward with several drawers pulled open. A plush toy, lamp, picture frame, plant and clothes are on or in the chest. A white headline sits at the top. The woman holds one finger up and has her other arm out toward the chest."
+ },
+ "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the dresser is actually tipping or just staged to look that way. The exact furniture model. Any motion, audio or sequence, since this is a still preview. Any text overlay beyond the ad copy supplied with the asset (\"Anchoring furniture keeps homes safer / Make your home safer / Safer homes start here\", CTA \"Learn More\"), which does not appear in the image.",
+  "on_screen_text": [],
+  "people_and_setting": "One adult woman with short dark hair, wearing a necklace, a red cardigan over a blue/pink floral top, burgundy trousers and black shoes. She looks toward the camera. The setting is a seamless light grey studio with a grey floor.",
+  "product_visibility": "A white multi-drawer chest of drawers fills the left and center of the frame and is fully visible. Its drawers are open and it appears tilted. No logo or brand text is legible. No wall anchor or anchoring hardware is visible.",
+  "summary": "A still image of a woman in a red cardigan and floral top standing in a plain grey studio, gesturing with one arm toward a white chest of drawers while raising the index finger of her other hand. The dresser has all drawers pulled open, with clothing visible inside, and is tilted forward. Items on top include a lamp, a plush toy, a framed photo, dried stems and a green glass object."
+ },
+ "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4": {
+  "frames_seen_ms": [
+   0,
+   4772,
+   9544,
+   14316,
+   19088,
+   23861,
+   28633,
+   33405,
+   38177,
+   42950
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the Soundgear Clips appear in close-up between sampled frames. Whether the earpiece at 00:38.2 is a Soundgear Clip. Any end card or CTA overlay in the video itself. The ad copy and CTA come from the metadata, not from frames. Music or sound beyond the transcribed speech.",
+  "on_screen_text": [
+   "the most random",
+   "let's go to Salt Lake City",
+   "But JBL actually",
+   "played and quite literally",
+   "because my sister is",
+   "open sound technology",
+   "it was time",
+   "I have a yes sister",
+   "JBL (logo on booth)",
+   "Ad copy: Curious what open-ear clips look like on? Take a closer look at the fit of JBL Soundgear Clips.",
+   "CTA: Shop now"
+  ],
+  "people_and_setting": "Two women, sisters per the voiceover, shown in an airport, outdoors at a 5K and festival, a hotel room, a night festival scene and a JBL booth. Other attendees are in the background. The style is handheld phone footage.",
+  "product_visibility": "Product is mostly spoken about rather than shown. The JBL logo and earbuds in display cases are visible at 00:19.1. At 00:38.2 small earpieces are visible in the ears of the women. The Soundgear Clips are not clearly identifiable in any other sampled frame.",
+  "spoken_lines": [
+   "00:00.0 Being a long distance sister is not for the week.",
+   "00:02.0 It should actually be illegal.",
+   "00:03.6 So I will ask her to do the most random things with me",
+   "00:05.6 and you already know I'm bringing my JBL sound gear clips",
+   "00:07.6 because road trip with the sister.",
+   "00:09.2 I was like, let's go to Salt Lake City and do a 5K.",
+   "00:11.7 And then let's go to music festival after.",
+   "00:13.3 And she was like, okay.",
+   "00:14.3 She also cooked with this hairstyle.",
+   "00:16.0 Should I do stuff like this more?",
+   "00:17.2 I feel like I'm so basic with my hair.",
+   "00:19.0 But JBL actually had an activation at the festival,",
+   "00:21.4 which was so much fun.",
+   "00:22.4 We literally just played quite literally dance the night away,",
+   "00:24.6 which I feel like we both needed.",
+   "00:26.0 And then the next day it was the 5K.",
+   "00:27.4 I was terrified because my sister",
+   "00:28.9 is like really good at running.",
+   "00:30.1 And I'm definitely a beginner.",
+   "00:31.0 But we were able to talk and listen to our music",
+   "00:33.0 because of the open sound technology",
+   "00:34.6 on the sound gear clips, which is why I'm obsessed with them.",
+   "00:37.3 And then sadly, it was time to say goodbye.",
+   "00:39.3 My fiance picked me up from the airport.",
+   "00:41.2 Yeah, I'm just grateful I have a yes, sister."
+  ],
+  "summary": "Vertical creator-style travel vlog about a long-distance sisters' trip to Salt Lake City. It moves from an airport, to a 5K and music festival, a hotel hair-styling scene, and a JBL activation booth. It ends with an airport hug. A creator voiceover with word-by-word captions mentions the JBL Soundgear Clips and their open sound technology.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "A woman in a navy tee, jeans and yellow shoes walks or dances toward the camera in an airport concourse."
+   },
+   {
+    "at": "00:04.8",
+    "shows": "View through an airport window of a plane tail at sunset. Caption: \"the most random\"."
+   },
+   {
+    "at": "00:09.5",
+    "shows": "Two smiling women taking a selfie outdoors in sunlight. One wears a running vest. Caption: \"let's go to Salt Lake City\"."
+   },
+   {
+    "at": "00:14.3",
+    "shows": "Hotel room. One woman stands and styles the hair of another, who sits on a bed in a green and yellow top."
+   },
+   {
+    "at": "00:19.1",
+    "shows": "Close view of a lit orange/yellow JBL display counter with earbuds in clear cases, a tablet above and a large JBL logo. Caption: \"But JBL actually\"."
+   },
+   {
+    "at": "00:23.9",
+    "shows": "Night scene. Two women in festival outfits, one in a Brazil-style mesh jersey, laugh toward the camera. Caption: \"played and quite literally\"."
+   },
+   {
+    "at": "00:28.6",
+    "shows": "A woman in black athletic wear talks to the camera outdoors under a tent. Caption: \"because my sister is\"."
+   },
+   {
+    "at": "00:33.4",
+    "shows": "The same woman laughs, bending forward, at a daytime outdoor event with tents and people. Caption: \"open sound technology\"."
+   },
+   {
+    "at": "00:38.2",
+    "shows": "Two women hug and laugh at the event. One wears a running vest and the other a black sports top. Small earpieces are visible in the ears. Caption: \"it was time\"."
+   },
+   {
+    "at": "00:43.0",
+    "shows": "First-person view of two women hugging in an indoor station or airport. Caption: \"I have a yes sister\"."
+   }
+  ]
+ },
+ "media/jbl/soundgear-sisters-training-1022795287549995.mp4": {
+  "frames_seen_ms": [
+   0,
+   5980,
+   11960,
+   17940,
+   23920,
+   29900,
+   35880,
+   41860,
+   47840,
+   53820
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "What happens between the sampled frames (about 6 seconds apart). Whether the JBL Soundgear Clips are clearly worn or shown at any moment, since no frame shows legible JBL branding. Whether any on-screen caption other than the one at 00:00 appears between frames. Whether the keychains are JBL-branded. Any end card, logo or CTA overlay beyond what the frames show. The identity of the people (only a first name, \"Seth\", appears in the machine transcript).",
+  "on_screen_text": [
+   "Signed up for a 5K with my runner sister... accidentally joined training camp",
+   "SALTY (on tent signage)",
+   "UNA PUBLIC (partial building signage)",
+   "MARVEL (on a person's shirt)"
+  ],
+  "people_and_setting": "Two women (sisters). One wears a mauve/pink sleeveless workout set with a hydration vest and a hair bun. The other wears a black zip-up jacket and black leggings. Settings: a residential street under blue sky (00:00), a hotel room with a bed (00:06–00:18), a car lot/street (00:23), a street with a van (00:29), a sidewalk with a pug (00:35), a run-club event with tents and attendees (00:41), a table of keychains handled by several people (00:47), and an outdoor patio selfie (00:53).",
+  "product_visibility": "The product is hard to see in the frames. At 00:00 a small blue earpiece appears on the right ear of the woman in pink. At 00:17.9 she holds a small blue object in her hand. At 00:29.9 a small earpiece may be on the ear of the woman in the black jacket, but this is not clear. No JBL logo or packaging is legible in any frame. The JBL Soundgear Clips are named only in speech (00:19.5–00:23.7). The keychains at 00:47 are shown as a JBL activation per the transcript, with no JBL branding legible.",
+  "spoken_lines": [
+   "00:00.0–00:04.3 \"Get away some light energy going like this, tighten your core, shoulders back, keep your arms close to you.\"",
+   "00:04.3–00:10.2 \"That y'all said, we're in Salt Lake City, we're about to do a 5k, I brought my sister, she's queen of running.\"",
+   "00:10.2–00:19.5 \"I don't know about queen of running, you're joking, pray for us, pray for her, she's going to want to need your prayers right now.\"",
+   "00:19.5–00:23.7 \"Okay, Seth, I made sure to bring my JBL sound gear clips because I want to be able to y'all sing.\"",
+   "00:23.7–00:28.3 \"We live hours away from each other now, so it's so important to me that we still get to like hang out.\"",
+   "00:28.3–00:31.4 \"Oh my gosh, the altitude was making it so hard, but we pushed through.\"",
+   "00:31.4–00:36.3 \"And I love that open sound technology that they have on these. And just that I could listen to my music, but hear everything around me.\"",
+   "00:36.3–00:39.1 \"Because my favorite thing about running clubs is just the energy.\"",
+   "00:39.1–00:40.7 \"Everyone's rooting each other on.\"",
+   "00:40.7–00:47.1 \"My favorite thing about having a big sister is just she pushes me to always try my best and just to have fun at the end of the day.\"",
+   "00:47.1–00:48.6 \"So thanks mom for a built-in bestie.\"",
+   "00:48.6–00:51.7 \"We stopped by the JBL activation of the anime, these cute little key chains.\"",
+   "00:51.7–00:53.9 \"Oh wow, we had so much freaking fun.\"",
+   "(Machine transcript, may contain errors.)"
+  ],
+  "summary": "Vertical creator-style video of two sisters preparing for and attending a 5K in Salt Lake City. It opens on a woman in a pink workout set outdoors with a caption, cuts to a hotel room where two women talk and one holds a small blue object, then shows outdoor street and run-club scenes, a pug on a sidewalk, an event with tents, a table of colorful keychains, and a closing selfie of both women smiling. Voiceover/dialogue mentions JBL Soundgear Clips and open sound technology.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman in pink workout set and hydration vest on a residential street, with a blue earpiece on her ear. Caption: \"Signed up for a 5K with my runner sister... accidentally joined training camp\"."
+   },
+   {
+    "at": "00:06.0",
+    "shows": "Hotel room. Woman in black zip jacket stands in front of the bed with fingertips together near her chin. The woman in pink stands behind her in the doorway area."
+   },
+   {
+    "at": "00:12.0",
+    "shows": "Close view of the back of the black-jacketed woman's head (hair bun with scrunchie). The woman in pink gestures with a raised hand. Black items lie on the bed."
+   },
+   {
+    "at": "00:17.9",
+    "shows": "Both women side by side in the hotel room. The woman in pink holds a small blue object and a phone while talking. The woman in black touches her temple and smiles with eyes closed."
+   },
+   {
+    "at": "00:23.9",
+    "shows": "Outdoors by a car. Woman in a gray hoodie with sunglasses on her head smiles in selfie view. The woman in the black jacket stands behind her, laughing."
+   },
+   {
+    "at": "00:29.9",
+    "shows": "Woman in black jacket against blue sky, hand on chest and mouth open. A gray van is behind her."
+   },
+   {
+    "at": "00:35.9",
+    "shows": "Point-of-view down at a sidewalk. A black-clad leg and white shoe are in the frame. A pug on a leash and a person in patterned pants are in the distance."
+   },
+   {
+    "at": "00:41.9",
+    "shows": "Woman in black laughing and bent forward with hands on her knees. A parking-lot event is behind her with tents (one reads \"SALTY\") and people."
+   },
+   {
+    "at": "00:47.8",
+    "shows": "Table with orange and white bins of colorful keychains or loops. Several people's hands are picking items. One person wears a MARVEL shirt."
+   },
+   {
+    "at": "00:53.8",
+    "shows": "Selfie of the two women smiling outdoors on a patio with a crowd behind them. One wears the hydration vest."
+   }
+  ]
+ },
+ "media/lindt/christmas-gifts-delivered-1155160400293009.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the image is part of a larger carousel or has motion. The ad copy supplied with the asset reads: \"Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts\", with the CTA \"Shop Now\"; none of this is in the image itself. Small text on the boxes and ribbon is too small to read beyond the Lindt name.",
+  "on_screen_text": [
+   "Lindt",
+   "Chocolate Gifts Delivered to your Door"
+  ],
+  "people_and_setting": "No people. A stylised red interior with a red curtain, red wall panelling, a garland with ornaments at right, and a warm-toned floor.",
+  "product_visibility": "No chocolate bar or packaged chocolate is clearly shown. The Lindt-branded gift boxes and ribbon are visible: red and green boxes with red bows at the bottom right and center, plus smaller round gold and red boxes at lower left. The Lindt name appears on the ribbon and on the boxes in small text.",
+  "summary": "A still image of a decorated Christmas tree with a gold star, gold and red baubles and lights, in a red room with red curtain at left and a wreath at right. A red ribbon printed with the Lindt name spirals around the tree. Wrapped gift boxes in red, green and gold with red bows sit at its base. The Lindt logo with a gold emblem is at top, and the headline is centered over the tree."
+ },
+ "media/linkedin/designed-to-work-1117316390974202.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad copy and CTA ('Learn More') are supplied as metadata, not shown in the image. The laptop content, the specific campaign details, and whether the 'bull$pend' wordplay is intended are not visible in the image.",
+  "on_screen_text": [
+   "Cut the bull$pend.",
+   "LinkedIn"
+  ],
+  "people_and_setting": "One man with short dark hair, wearing a red/orange sweater over a light blue collared shirt, navy trousers, dark sneakers and a wristwatch. He lounges on a sage-green looping sofa with a round cushion, on a wood floor, in a bright room with windows and ceiling lights.",
+  "product_visibility": "No product interface shown. The only brand element is the LinkedIn logo (white wordmark with 'in' box) at mid-left. The man holds a laptop, but its screen is not visible.",
+  "summary": "Vertical still image of a man reclining on a large sage-green, curvy sculptural sofa in an office-like space, legs up, holding an open laptop and looking at it with a skeptical expression. White headline text 'Cut the bull$pend.' sits at left with the LinkedIn logo beneath it."
+ },
+ "media/linkedin/views-without-conversions-1132163459198338.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image is a still, so there is no motion, audio or sequence. Whether the vial and coffee beans are meant as a scent or smell reference is not stated. The headline's 's' is rendered as a dollar sign, as 'bull$pend'.",
+  "on_screen_text": [
+   "Cut the bull$pend.",
+   "Linkedin"
+  ],
+  "people_and_setting": "One woman, adult, seated at a counter in a modern office with glass partitions and pendant lights. A blurred person is visible at the left edge, and steam or smoke swirls at the upper left. A hand at the right edge holds a mug.",
+  "product_visibility": "No product or ad interface is shown. The LinkedIn logo appears at the left, mid-frame, below the headline. The ad copy and CTA are in the metadata, not in the image: '3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads' and 'Try the campaign exercise'.",
+  "summary": "A vertical still shows a woman with wavy light-brown hair in a rust-red sweater and layered gold necklaces, seated at a counter in an office, looking off to the side with a skeptical expression and one hand raised near her chest. Steam rises from a white mug in front of her. Large white headline 'Cut the bullspend.' sits on the left with the LinkedIn logo below it. In the foreground is a wooden tray with a small glass vial and scattered coffee beans."
+ },
+ "media/lovable/tools-that-fit-15s-2671352843267916.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Audio: no speech was detected, and music or sound effects cannot be assessed from the frames. Motion and transitions between the sampled frames, and exact timing of the typing, the approval click and the layout change, are not visible. The ad copy mentions publishing and checking a URL, but no publish step or URL appears in the sampled frames. There is no CTA on screen.",
+  "on_screen_text": [
+   "Still",
+   "Still sorting shifts in the group chat?",
+   "Damson & Rye crew · 10",
+   "Maya",
+   "Anyone take my Thu close?",
+   "Sam",
+   "Running 10 late",
+   "Priya",
+   "Off Fri–Mon?",
+   "Create",
+   "Create a shared shift schedule with att",
+   "Create a shared shift schedule with attendance and leave",
+   "Damson & Rye",
+   "Shifts",
+   "+6",
+   "Shared with 10",
+   "This week",
+   "Thu, Nov 12 to Sun, Nov 15",
+   "Crew",
+   "Thu 12",
+   "Today",
+   "Fri 13",
+   "Sat 14",
+   "Sun 15",
+   "Maya Chen / Shift lead",
+   "Leo Ramos / Barista",
+   "Sam Whitfield / Barista",
+   "Priya Nair / Front of house",
+   "3–10p Close",
+   "6a–1p Open",
+   "10a–4p Mid",
+   "3–10p Close",
+   "6a–1p Open",
+   "10a–4p Mid",
+   "9a–3p Mid",
+   "7a–2p Open",
+   "10a–4p Mid",
+   "3–10p Close",
+   "Today",
+   "1 of 2 in",
+   "2 of 2 in",
+   "In 5:58a",
+   "In 9:10a",
+   "Check In",
+   "Time off",
+   "1 request",
+   "All caught up",
+   "Priya Nair",
+   "Fri, Nov 13 to Mon, Nov 16 · 4 days",
+   "Decline",
+   "Approve",
+   "Approved",
+   "Off Leave",
+   "One schedule the whole team can see",
+   "Build what you need with",
+   "Lovable"
+  ],
+  "people_and_setting": "No real people on camera. Small avatar photos appear in the chat mock-up and schedule UI (Maya, Sam, Priya, Leo). Setting is a graphic gradient background with app UI mock-ups, then a plain black end card. A mouse cursor is visible in the UI.",
+  "product_visibility": "The Lovable logo (heart icon and wordmark) appears only on the end card, from about 13.2s (icon alone) and fully at 14.9s. The Lovable-built app is shown as a schedule UI from 6.6s to 11.6s. The prompt box at 1.7–5.0s has no visible Lovable branding.",
+  "spoken_lines": [],
+  "summary": "On a dark-to-purple/pink gradient, a group chat about shift cover (Maya, Sam, Priya) appears under the word 'Still', which becomes the headline 'Still sorting shifts in the group chat?'. A prompt box types 'Create a shared shift schedule with attendance and leave', then a weekly shift schedule UI for 'Damson & Rye' appears, with check-ins and a time-off request that gets approved. The caption 'One schedule the whole team can see' shows, then a black end card reads 'Build what you need with' plus the Lovable logo.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Gradient background with the word 'Still' and a group chat card 'Damson & Rye crew · 10' with three messages from Maya, Sam and Priya."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Headline 'Still sorting shifts in the group chat?'. Dark prompt box shows 'Create' being typed."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "The prompt reads 'Create a shared shift schedule with att' (typing in progress)."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "The prompt is complete: 'Create a shared shift schedule with attendance and leave'. A cursor is over the send arrow."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "The headline is gone. The 'Damson & Rye' weekly schedule appears, with Today at 1 of 2 in (Priya checked in at 5:58a, Sam shows a Check In button) and a Time off request for Priya Nair with Decline and Approve buttons."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Today shows 2 of 2 in (Sam in 9:10a). The cursor is near the bottom of the Today panel. The time-off request is still pending."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Caption 'One schedule the whole team can see'. Priya's Fri–Sun cells now read 'Off Leave', and the time-off panel shows 'All caught up' and 'Approved'."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "The same schedule state and caption as the previous frame."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Black end card with 'Build what you need with' and a pale heart icon."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "End card with the colored Lovable heart logo and the wordmark 'Lovable'."
+   }
+  ]
+ },
+ "media/lovable/tools-that-fit-35s-1553684446562893.mp4": {
+  "frames_seen_ms": [
+   0,
+   3834,
+   7668,
+   11503,
+   15337,
+   19172,
+   23006,
+   26841,
+   30675,
+   34510
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including how the chat flow runs and the exact cut points. No voice-note playback or WhatsApp interface is visible in the frames. Whether the phone shows a message cannot be seen. No ad copy or CTA button text was supplied. The wording of the spoken brand line is a machine-transcript error ('unlovable'); the on-screen caption says 'Lovable'. Any end card or logo after 00:34.5 cannot be seen.",
+  "on_screen_text": [
+   "after you've closed.",
+   "So I built this on Lovable.",
+   "customers,",
+   "for the AI part,",
+   "“Hi, how much is",
+   "for Thursday?”",
+   "and found a slot",
+   "Your phone should",
+   "The links down below.",
+   "Ready to build, Harrison?",
+   "Add AI to your apps",
+   "Build a booking assistant for my hair salon that answers our WhatsApp. It answers questions about treatments and prices, understands voice notes, checks the calendar, books the appointment and sends a deposit link. Here's our price list: Women's cut £45 / Men's cut £25 / Full colour from £85",
+   "Beautiful Hair. Effortless Booking.",
+   "ATELIER",
+   "Welcome to Atelier Hair Studio.",
+   "How can I help with your appointment?",
+   "How much is balayage?",
+   "Can I book a women's cut this Saturday?",
+   "What times are free tomorrow?",
+   "AI Booking Assistant",
+   "Book an appointment",
+   "Balayage",
+   "Pay £49 deposit",
+   "Edit with Lovable"
+  ],
+  "people_and_setting": "One young man with short reddish hair, black t-shirt, filmed selfie-style vertically in a room with a blue wave artwork, a shelf with books and a plant, and purple ambient light. Laptop screen recordings are shot from the camera. He holds a red phone in later talking-head shots.",
+  "product_visibility": "Lovable appears on screen from 00:07.7 to about 00:27, shown through the laptop: the prompt screen ('Ready to build, Harrison?'), the generated Atelier salon site with an AI Booking Assistant chat widget, and a 'Edit with Lovable' badge. At 00:26.8 the chat shows a held Balayage slot and a 'Pay £49 deposit' button. The Lovable name is on a badge and in a caption, and is spoken in the machine transcript.",
+  "spoken_lines": [
+   "00:00.0 'If you run a salon half of your clients are trying to book appointments after you've closed,'",
+   "00:04.5 'and by morning they've already booked somewhere out, so I do this unlovable. I asked it to build'",
+   "00:09.4 'a booking assistant that answers customers, checks availability and takes deposits,'",
+   "00:13.9 'and I didn't set anything up for the AI part. I just asked for it. Now I'll be the customer.'",
+   "00:19.0 'Hi, how much is a baliage, and do you have anything for Thursday? It clearly understood my voice'",
+   "00:24.6 'note, answered with prices, and found a slot and sent a deposit link. And I just wake up to the'",
+   "00:29.7 'the book. Your phone should not be your receptionist. Build one unlovable, the links down below.'"
+  ],
+  "summary": "A young man in a black tee speaks to camera in a home setting about salon clients booking after hours. The video cuts to laptop screen recordings: a Lovable prompt for a hair-salon WhatsApp booking assistant, the generated 'Atelier' site, and the AI Booking Assistant chat. It returns to him holding a red phone, with a yellow flash transition around the customer message, and ends on a spoken call to build one on Lovable with links below.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Man speaking to camera, hand raised near chin; no caption yet."
+   },
+   {
+    "at": "00:03.8",
+    "shows": "Man speaking to camera; caption 'after you've closed.'"
+   },
+   {
+    "at": "00:07.7",
+    "shows": "Laptop screen close-up of Atelier Hair Studio site with AI Booking Assistant chat widget and suggested questions; caption 'So I built this on Lovable.'"
+   },
+   {
+    "at": "00:11.5",
+    "shows": "Laptop showing Lovable prompt screen 'Ready to build, Harrison?' with the salon booking prompt typed in; a hand-shaped pointer is at the send button; caption 'customers,'"
+   },
+   {
+    "at": "00:15.3",
+    "shows": "Laptop showing the generated Atelier site 'Beautiful Hair. Effortless Booking.' with a side panel; caption 'for the AI part,'"
+   },
+   {
+    "at": "00:19.2",
+    "shows": "Man with eyes closed speaking, holding a red phone; caption '“Hi, how much is'"
+   },
+   {
+    "at": "00:23.0",
+    "shows": "Washed-out yellow flash transition over the man; caption 'for Thursday?”'"
+   },
+   {
+    "at": "00:26.8",
+    "shows": "Laptop showing the chat with a held balayage slot, Thursday 12 November at 10:00, and a 'Pay £49 deposit' button; caption 'and found a slot'"
+   },
+   {
+    "at": "00:30.7",
+    "shows": "Man holding the red phone up, speaking; caption 'Your phone should'"
+   },
+   {
+    "at": "00:34.5",
+    "shows": "Man holding the red phone lower, speaking; caption 'The links down below.'"
+   }
+  ]
+ },
+ "media/meesho/first-order-offer-953573607005202.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Brand logo presence beyond the image, the garment's size or age range, and the price are not shown. The offer details come only from the ad copy, not from the image. Whether the code is a SKU is not stated.",
+  "on_screen_text": [
+   "s-10022669"
+  ],
+  "people_and_setting": "No people. The garments are laid flat on a plain white background.",
+  "product_visibility": "The product fills the frame and is clear. The red top is at top right, the cream skirt with gold border is in the centre and bottom, and the dupatta is at top left. There is no Meesho logo or offer text in the image. A small catalogue code is at bottom left.",
+  "summary": "A still product photo of a children's lehenga-style set on a white background: a red short-sleeved blouse with gold floral embellishment, a cream/white flared skirt with a gold and red border and red tasselled drawstring, and a folded cream dupatta with gold edging at upper left. The ad copy (not in the image) offers up to 35% off a first order, with Free Delivery, Cash-on-delivery and Easy returns, and the CTA is Shop Now."
+ },
+ "media/meesho/returning-shopper-offer-1452758810354364.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The watermark near the bottom left is faint and partly illegible (looks like script lettering). The image has no Meesho branding, price or CTA; those come only from the ad copy supplied separately (Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns; CTA Shop Now). Balloon count is approximate because some are partly hidden.",
+  "on_screen_text": [
+   "s-100891401"
+  ],
+  "people_and_setting": "No people. Plain white/light background with a bunch of balloons filling the frame.",
+  "product_visibility": "Balloons fill the whole frame and are clear and in focus: about 4 purple and 4 gold chrome-finish balloons. Whether they are the advertised product is not stated in the image. The ad copy mentions items starting at Rs.99 generally.",
+  "summary": "A still image shows a close-up cluster of glossy metallic balloons in purple and gold against a white background, tied together at the bottom. A faint watermark and a small product code appear in the lower area. No offer text or logo is in the image itself."
+ },
+ "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image shows no footwear, so the styles covered by the discount can't be seen. The CTA \"Get Directions\" and the ad copy come from the metadata, not the image. The image doesn't show whether the offer applies to specific products or stores.",
+  "on_screen_text": [
+   "Up to 40% off select styles",
+   "new balance",
+   "new balance",
+   "new balance",
+   "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+  ],
+  "people_and_setting": "No people. Plain beige studio-style backdrop with three paper shopping bags on a surface.",
+  "product_visibility": "No footwear is shown. The products are three branded shopping bags in the center: a small white bag with red tissue paper, a larger red bag with white tissue paper, and a gray-brown bag with white tissue paper. The \"new balance\" wordmark is legible on each bag. The NB logo is at top center.",
+  "summary": "Still image on a beige background. The New Balance NB logo is at top center, with the headline \"Up to 40% off select styles\" below it. Three New Balance shopping bags (white, red, gray-brown) with tissue paper sit in the lower middle. Small disclaimer text runs along the bottom."
+ },
+ "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Shoe size, price and any other text beyond the badges are not visible. The image carries no headline, CTA or caption overlay; the ad copy and Shop Now CTA come from the metadata, not the image. The tongue lettering is only partly legible.",
+  "on_screen_text": [
+   "AIR (on the heel midsole badge)",
+   "Partial lettering on the tongue, only partly legible (appears to read \"MONARCH\" in part)",
+   "Nike swoosh logo on the side of the shoe"
+  ],
+  "people_and_setting": "No people. Plain white studio background with a soft ground shadow.",
+  "product_visibility": "The product fills most of the frame, centered, in full side view. White leather upper, navy and grey swoosh, navy outsole edge, visible Air unit badge at the heel, and white laces. Clearly visible and unobstructed.",
+  "summary": "A still product image of a single white Nike Air Monarch IV sneaker with navy accents, shown in side profile facing left on a plain white background with a soft shadow beneath. No people or other elements."
+ },
+ "media/nike/air-monarch-work-3422506447952881.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The exact model is not confirmed by the image. The ad copy names the Nike Air Monarch IV, but no text in the image verifies this. The shoe's size, price and the tiny tongue and heel text cannot be read. The ad copy and CTA ('See available sizes for the Nike Air Monarch IV before ordering.' / 'Shop Now') come from metadata and do not appear in the image.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Plain white studio background with a soft shadow under the shoe.",
+  "product_visibility": "The shoe fills most of the frame and is centered, shown in full side view. The Swoosh, laces, tongue, heel loop and heel air unit are clearly visible. Tiny text on the tongue and heel unit is too small to read.",
+  "summary": "A still product photo of a single all-black leather Nike sneaker in side profile, facing left, on a plain white background. It shows a black Swoosh on the side, black laces, a heel pull loop and a visible air-unit window in the heel. No people or added graphics appear."
+ },
+ "media/nvidia/ai-factory-build-1713723466935127.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The exact system model, since no model name is legible. Whether the woman is sliding, opening or inspecting the unit. Her role or identity. The exact location. The image has no motion or audio, so nothing about sequence applies.",
+  "on_screen_text": [],
+  "people_and_setting": "One woman with long red-orange braids, a hoop earring, a black headband and a black high-neck long-sleeve top. She faces right, with both hands on a server unit. The setting looks like a data center with racks of equipment. A small green light is visible near her ear.",
+  "product_visibility": "Hardware is shown on the right: textured gold-beige server chassis panels with small NVIDIA logos on the edges. Dark server racks fill the left background. The logo is small and only partly legible. No product name or model is readable.",
+  "summary": "A still photo of a woman in profile, with long red-orange braids and a black top, in a data center. She touches or slides a champagne-gold textured server panel in a rack on the right. Dark server racks are behind her on the left. No overlaid text or graphics."
+ },
+ "media/nvidia/ai-factory-roi-1124811817134233.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the hardware shown is an NVIDIA DGX system, since no legible branding appears. Image-only: no audio, motion or text overlay exists to assess. The ad copy and CTA (\"Download\") sit outside the image and are not part of it.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Indoor data center corridor with server racks on the left, a white perforated floor and fluorescent ceiling lights. Some racks show small green and red indicator lights and cabling at the top left.",
+  "product_visibility": "The racks and gold/tan modular units on the left are the main subject and are clearly visible. No NVIDIA or DGX logo or product name is legible in the image. A small mark on the first tan unit is too small to read. Any link to DGX comes only from the ad copy, not from the image.",
+  "summary": "A still photo of a data center aisle in perspective. Black server racks line the left side, with gold/tan panelled units mounted in them. A white perforated raised floor leads toward a dark far end under ceiling light panels. No people or overlaid graphics are visible."
+ },
+ "media/postman/api-platform-finserv-guide-4126846444292440.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the file is used in any animation or placement beyond this still. Nothing about performance, targeting or the guide's contents beyond the cover can be told. The ad copy metadata says 'assigned Postman guide' and CTA 'Download', while the image button reads 'Read the guide'.",
+  "on_screen_text": [
+   "POSTMAN",
+   "A faster way to tame API sprawl.",
+   "Platform engineering tips for a growing API footprint.",
+   "Read the guide",
+   "POSTMAN",
+   "Platform Engineering for Financial Services:",
+   "From API Sprawl to Governed by Default"
+  ],
+  "people_and_setting": "No people. Flat graphic layout on a soft orange-peach gradient background.",
+  "product_visibility": "The product is a guide (ebook). Its cover mockup is at lower right, about a third of the frame, and is clearly legible with the title text and icon illustrations. The Postman logo appears at top left and on the cover.",
+  "summary": "A square static ad on a peach-to-white gradient. The Postman logo sits top left, with the headline 'A faster way to tame API sprawl.' below it. Under that are a short supporting paragraph and an orange 'Read the guide' button on the left. On the right is a mockup of a guide cover titled 'Platform Engineering for Financial Services', with illustrations of a bank, a hexagon badge with a check, a dollar coin, a bar chart and a central orange button."
+ },
+ "media/postman/api-platform-guide-908447204974668.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the guide is gated or requires a form. The ad's 'Download' CTA field and body copy are separate from the image, so the image does not show them. Nothing about the landing page can be told from the image. No audio or motion, as this is a still.",
+  "on_screen_text": [
+   "POSTMAN",
+   "A faster way to tame API sprawl.",
+   "Platform engineering tips for a growing API footprint.",
+   "Read the guide",
+   "POSTMAN",
+   "API Platform Engineering:",
+   "From API Sprawl to Governed by Default"
+  ],
+  "people_and_setting": "No people. Flat graphic layout on a soft orange/peach gradient background. The guide cover has an illustration of a bank/columns building icon, a hexagon with a checkmark, a dollar coin, a bar chart and a central orange button with the Postman logo.",
+  "product_visibility": "The product is the guide, a downloadable PDF shown as a book-style cover mock-up on the right half, about 40% of the frame width. The cover title is legible. The Postman logo appears twice, on the ad and on the cover.",
+  "summary": "A square static ad with a peach-to-white gradient background. The Postman logo is at top left, followed by the headline 'A faster way to tame API sprawl.' and a subhead. An orange 'Read the guide' button is at bottom left. On the right is a mock-up of a guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default'."
+ },
+ "media/puma/app-early-access-1829335934289583.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the clothing and shoes are specific named PUMA products. The image has no legible headline, offer, or app visuals. The ad copy 'Early Access and much more are waiting for you on the PUMA App PUMA APP' and the CTA 'Install Now' come from the metadata and are not visible in the image.",
+  "on_screen_text": [
+   "PUMA logo (white cat silhouette, top left; no wordmark text legible)"
+  ],
+  "people_and_setting": "Two people in an indoor room with a rough, plain wall in yellow-beige. The woman stands on the left. She has her hair up with a headband and wears a dark cropped top with orange-red striped sleeves and a long red plaid skirt. The man sits on the right. He wears a dark cap, a red-orange t-shirt, and a dark patterned tracksuit with orange side stripes. Around them: a boombox on a wooden bench, framed posters on the wall, a small fan, and a metal shelf cart. Green painted blobs show along the left edge.",
+  "product_visibility": "The man's red PUMA sneakers with white detailing are clearly visible at the bottom center. The woman's red shoes are partly visible. The tracksuit with orange side stripes is also prominent. The PUMA logo is visible at top left. No app interface or phone is shown.",
+  "summary": "A still image of two people in a muted yellow-beige room with posters on the wall. A woman stands behind and a man sits on a speaker-like red box in the foreground. Both wear orange and red clothing. A white PUMA cat logo is in the top left corner."
+ },
+ "media/puma/app-exclusive-drops-1080446293931056.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the phone is showing the PUMA app, since the screen is not visible. Any offer, price or app-exclusive drop details are not shown in the image. The CTA and ad copy are outside the image and not part of the visual.",
+  "on_screen_text": [
+   "PUMA logo (white cat mark, top right)"
+  ],
+  "people_and_setting": "One woman with braided hair pulled back, small earrings and a ring. She leans on a white platform in a studio with a pink/purple backdrop sweep and dark ceiling with lighting rigs.",
+  "product_visibility": "No product is shown beyond apparel. The black-and-white PUMA track jacket with a small PUMA cat logo on the chest is clearly visible. A smartphone is held mid-frame, with its screen facing away from the viewer so the app is not visible.",
+  "summary": "Vertical still of a woman leaning on a white block in a purple-lit photo studio, holding a smartphone toward the camera and looking at it with a slight smile. She wears a black and white PUMA track jacket over a white tee. A white PUMA logo sits at top right."
+ },
+ "media/ramp/ai-cost-ownership-2699190287187759.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image has no motion or audio. The ad copy and the \"Learn More\" CTA come from the metadata and are not visible in the image. The mockup's data source and whether the figures are real or illustrative cannot be told from the image.",
+  "on_screen_text": [
+   "ramp",
+   "AI costs. Clearer ownership.",
+   "See spend by team, project or key where available.",
+   "$884K spent this week",
+   "Claude Opus 4.6",
+   "$598,400",
+   "Opus 4.6",
+   "Highest spend",
+   "984M",
+   "Total tokens consumed"
+  ],
+  "people_and_setting": "No people. Abstract blurred green and olive gradient background with UI mockup cards overlaid.",
+  "product_visibility": "The product is shown as a UI mockup in the lower half. The main white card reads \"$884K spent this week\" and has a horizontal bar (blue gradient, about 85% filled) labeled Claude Opus 4.6 / $598,400. A small card at upper right shows an Anthropic-style logo mark with \"Opus 4.6 / Highest spend\". A small card at lower left shows \"984M / Total tokens consumed\". All are clearly legible. The Ramp logo is at top left.",
+  "summary": "A still image with a blurred green-olive background. The Ramp logo sits at top left, with the headline \"AI costs. Clearer ownership.\" and a subline below it. In the lower half is a white dashboard-style card showing weekly spend, a bar for Claude Opus 4.6, and two smaller overlapping cards for highest spend and total tokens consumed."
+ },
+ "media/ramp/ai-spend-visibility-29895819873336825.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The small percentage badges are tiny and read approximately as ↑ 32% and ↑ 17%. The image does not show whether the arrows or percentages are real data. Audio, motion and any context beyond this single still are not applicable or not visible. The CTA \"Request a demo\" comes from the ad metadata and is not shown in the image.",
+  "on_screen_text": [
+   "ramp",
+   "AI spend changed. Know why.",
+   "Trace changes by provider and model.",
+   "Cursor",
+   "$1,090",
+   "Insights",
+   "AI token spend",
+   "Overview",
+   "Briefing",
+   "API keys",
+   "People",
+   "Total spend",
+   "$106K →",
+   "↑ 32%",
+   "Price per million tokens",
+   "$9.51 →",
+   "↑ 17%",
+   "2.46B",
+   "Output tokens"
+  ],
+  "people_and_setting": "No people. Abstract blurred green and olive gradient background with a UI mockup overlaid.",
+  "product_visibility": "The Ramp token spend dashboard mockup fills the lower half of the frame and is clearly legible. It is a white Insights panel titled \"AI token spend\" with a tab row, a Total spend tile and a Price per million tokens tile. Two floating cards overlap it: a Cursor spend bar at upper right and a 2.46B Output tokens card at right. The Ramp logo is at top left.",
+  "summary": "A still image with a blurred green-olive background. The Ramp logo is at top left, with the headline \"AI spend changed. Know why.\" and a subheadline below it. In the lower half is a product UI mockup: an \"AI token spend\" Insights panel with two metric tiles, a floating Cursor $1,090 bar card, and a floating 2.46B output tokens card."
+ },
+ "media/red-bull/festive-plans-1-1141689365129194.mp4": {
+  "frames_seen_ms": [
+   0,
+   655,
+   1311,
+   1966,
+   2622,
+   3277,
+   3933,
+   4588,
+   5244,
+   5900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Motion and transitions between sampled frames. The 'featured multipack' in the ad copy is not identified in the frames. Audio music and the exact timing of the caption's appearance between 00:03.9 and 00:04.6. No end card or CTA button is visible in the frames.",
+  "on_screen_text": [
+   "Red Bull gives you wiiings. (partial 'Red Bull giv' at 00:03.9, full from 00:04.6)",
+   "Red Bull (on cans)",
+   "ZERO CALORIES",
+   "ZERO",
+   "THE PINK EDITION",
+   "SUGARFREE",
+   "Forest Fruits",
+   "ENERGY DRINK (partly cut off)"
+  ],
+  "people_and_setting": "Illustrated cartoon characters: a woman with reindeer antlers headband and red jacket, and a man in a yellow sweater and blue jeans, both with small wings, dancing with two reindeer (one in a Santa hat and sunglasses, one with a red jingle-bell collar) in a white space with a string of lights and music notes. Later a reindeer in a striped scarf from behind, then a pink sleigh on white background.",
+  "product_visibility": "Cans are held by the characters from 00:00.0 and shown large from 00:02.0 (a reindeer holds a Red Bull can in the foreground at 00:02.0–00:03.3). From 00:04.6 to the end, a Red Bull Zero can and a Red Bull Pink Edition Sugarfree Forest Fruits can sit in a pink sleigh, centered and clearly legible. No multipack is visibly shown.",
+  "spoken_lines": [
+   "00:00.0–00:02.0 'Bring it on in Christmas time' (machine transcript)",
+   "00:02.0–00:04.0 'It's a Christmas time' (machine transcript)"
+  ],
+  "summary": "Illustrated, hand-drawn style animation. Two people with small wings and two dancing reindeer party under string lights with floating music notes, holding Red Bull cans. A reindeer's furry body and can fill the frame as a transition, then the scene cuts to a pink sleigh carrying a Red Bull Zero can and a Red Bull Pink Edition Sugarfree (Forest Fruits) can, with the caption 'Red Bull gives you wiiings.'",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman with antler headband and man in yellow sweater dance with two reindeer under string lights; music notes float; man holds a can."
+   },
+   {
+    "at": "00:00.7",
+    "shows": "Same dance scene, poses shifted; reindeer upright, man holding can."
+   },
+   {
+    "at": "00:01.3",
+    "shows": "Woman raises a can in one hand; man holds a can; reindeer dance in foreground."
+   },
+   {
+    "at": "00:02.0",
+    "shows": "Large furry reindeer arm in foreground holds a Red Bull can; people raise arms; another can in the air at top right."
+   },
+   {
+    "at": "00:02.6",
+    "shows": "Scene fading to a lighter wash; Red Bull can held up large by the foreground reindeer."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Reindeer seen from behind in a striped scarf, holding a Red Bull can, on a plain white background."
+   },
+   {
+    "at": "00:03.9",
+    "shows": "Reindeer moves to the right of the frame; the caption begins: 'Red Bull giv…'"
+   },
+   {
+    "at": "00:04.6",
+    "shows": "Pink sleigh with a Red Bull Zero can and a Pink Edition Sugarfree Forest Fruits can; caption 'Red Bull gives you wiiings.'"
+   },
+   {
+    "at": "00:05.2",
+    "shows": "Same sleigh and cans, slightly tilted, with motion lines; caption unchanged."
+   },
+   {
+    "at": "00:05.9",
+    "shows": "Same end frame as 00:05.2."
+   }
+  ]
+ },
+ "media/red-bull/festive-plans-2-4732549503647523.mp4": {
+  "frames_seen_ms": [
+   0,
+   655,
+   1311,
+   1966,
+   2622,
+   3277,
+   3933,
+   4588,
+   5244,
+   5900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Movement between the sampled frames. Whether any retailer name, multipack or pack-size information appears, since none is visible in the frames, although the ad copy refers to a multipack. Any audio other than the machine transcript, such as music or sound effects. The accuracy of the transcript, which is machine-generated.",
+  "on_screen_text": [
+   "Red Bull gives you wiings.",
+   "Red Bull (on cans)",
+   "ZERO CALORIES",
+   "Red Bull Zero (partly visible: 'Red Bu... ZER')",
+   "THE PINK EDITION SUGARFREE",
+   "Forest Fruits"
+  ],
+  "people_and_setting": "Cartoon-style illustration of a festive party. A woman with reindeer antlers, a red jacket and a braid, and a man in a yellow top and blue trousers, dance with two cartoon reindeer (one in a Santa hat and sunglasses, one with a red jingle-bell skirt). String lights hang behind them and music notes float around. Later frames show a furry figure from behind with a red striped scarf, then a pink sleigh against a white background.",
+  "product_visibility": "Red Bull cans are held by the characters from 00:00.0 and are small. At 02:00 a large can is held up in the foreground, with a Red Bull logo visible at 02:00 to 03:30. From 04:59 to the end the Red Bull Zero and Pink Edition Forest Fruits cans fill the frame in the sleigh, with the logo and variant names clearly legible. The caption is at the bottom.",
+  "spoken_lines": [
+   "00:00.0–00:02.0 (machine transcript): \"Bring it on in Christmas time\"",
+   "00:02.0–00:04.0 (machine transcript): \"It's a Christmas time\""
+  ],
+  "summary": "An illustrated, hand-drawn Christmas animation. Two dancing people with reindeer antlers and two dancing reindeer, under string lights and music notes, hold Red Bull cans. A furry reindeer-like figure in a red striped scarf then moves into the foreground holding a can, and the scene wipes to a pink sleigh carrying a Red Bull Zero can and a Red Bull Pink Edition (Forest Fruits) can, with the caption 'Red Bull gives you wiings.'",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman with antlers and man in a yellow top dance with two reindeer under string lights; the man holds a can."
+   },
+   {
+    "at": "00:00.7",
+    "shows": "Dancing continues; the reindeer sway and the man holds a can outstretched."
+   },
+   {
+    "at": "00:01.3",
+    "shows": "Woman raises a can in one hand; man holds a can. One reindeer wears a Santa hat and sunglasses."
+   },
+   {
+    "at": "00:02.0",
+    "shows": "A furry arm holding a large Red Bull can enters from the left foreground; the man tosses a can overhead."
+   },
+   {
+    "at": "00:02.6",
+    "shows": "The party scene fades to pale as the can is held up in the foreground by a furry hand."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Back view of a furry figure with a red striped scarf and tail, holding a Red Bull can."
+   },
+   {
+    "at": "00:03.9",
+    "shows": "Furry figure on a white background; the caption begins to appear: 'Red Bull gives'."
+   },
+   {
+    "at": "00:04.6",
+    "shows": "Pink sleigh carrying Red Bull Zero and Pink Edition Forest Fruits cans. Caption: 'Red Bull gives you wiings.'"
+   },
+   {
+    "at": "00:05.2",
+    "shows": "Same end frame, with the sleigh and cans slightly repositioned."
+   },
+   {
+    "at": "00:05.9",
+    "shows": "Same end frame held, unchanged."
+   }
+  ]
+ },
+ "media/renault/discover-kangoo-28046608111677272.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the van is the electric E-Tech version, since no E-Tech or electric badging is legible in the image. The image has no visible CTA button or dealer text; the ad copy and CTA 'Learn More' come from the metadata, not the image. Any motion or other placements are unknown.",
+  "on_screen_text": [
+   "RENAULT",
+   "KANGOO VAN",
+   "KANGOO VAN (on the front license plate area of the van)"
+  ],
+  "people_and_setting": "No people. The setting is a plain grey studio backdrop with a light floor reflection and shadow under the van.",
+  "product_visibility": "The white Kangoo van is centered and takes up the middle of the frame. It is fully visible and clear, shown from the front and left side, with the grille, headlights, Renault emblem and front plate readable.",
+  "summary": "A vertical still image on a grey gradient studio background shows a white Renault Kangoo van from the front three-quarter left view. White headline text sits at top left, and a large white outlined Renault diamond logo sits at right below the van."
+ },
+ "media/renault/kangoo-electric-test-drive-958576530566999.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad copy and CTA 'Book Now' come from the metadata, not the image. The image does not show them. Charging port, electric-specific features and the dealer are not visible. The number plate text is not legible.",
+  "on_screen_text": [
+   "RENAULT KANGOO",
+   "E-TECH ELECTRIC"
+  ],
+  "people_and_setting": "No people. Outdoor street scene with a green low building at left, a blue building with windows and a pitched roof at right, and a shaded dark foreground.",
+  "product_visibility": "The van is in the centre-left of the upper half, shown from the front three-quarter angle. It is fully visible, clear and well lit. The Renault logo is large in the lower right.",
+  "summary": "Vertical still image of a white Renault Kangoo E-Tech Electric van parked on a street in front of a green wall and a blue building under a blue sky. The headline sits at upper left, and a white Renault diamond logo sits at right in the dark lower half of the frame."
+ },
+ "media/samsung/fold8-keep-group-chats-1127073049896464.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames. The actual text on the phone screens, which isn't shown. The full legal text, because it's tiny. The 'Wil...' title wording at 00:01.7, which is mid-animation. The meaning of the white item in the man's hand at 00:11.6. Whether the Learn More button appears, since it isn't visible in the frames. The transcript's last line is garbled.",
+  "on_screen_text": [
+   "SAMSUNG",
+   "presents",
+   "Wil.. (partly animated, partly illegible at 00:01.7)",
+   "switchers",
+   "Availability of RCS and features may vary by device model, region and carrier. All members of a group chat must have RCS enabled. High-resolution transfers are limited to files of up to 100MB per transfer. For Android, requires latest version of Google Messages. For iPhone, requires iOS 26.5 or later with supported carrier. Image quality may vary. Within Google Messages, select the HD option in the image preview and choose \"Original quality\" to send higher resolution images. (small legal text, 00:08.3 to 00:11.6; only partly legible in the frames, so this wording is reconstructed)",
+   "The all-new",
+   "Galaxy Z Fold8 Ultra | Fold8",
+   "with RCS Messaging"
+  ],
+  "people_and_setting": "A woman with long brown hair in a dark textured sweater sits in a cream armchair in front of bookshelves. Two men sit on a blue velvet couch in a room with wood cabinets, a gold trophy and framed art. One has long blond hair and a gray jacket. The other has short hair, a beard and a green-gray quarter-zip. The scene is a staged group-therapy parody.",
+  "product_visibility": "A phone is held in the bearded man's hand from about 00:06.6 to 00:09.9, but the screen is mostly turned away. It shows a clock at 00:08.3. The first clear product view is at 00:13.2: the Galaxy Z Fold8 Ultra (black) and Fold8 (cream), shown from the back on a wooden table, with another phone partly visible at the right edge. A black end card follows with the Samsung logo.",
+  "spoken_lines": [
+   "00:00.0-00:01.0 \"What's holding you back?\"",
+   "00:01.0-00:03.0 \"He's worried about me and the green bubble guy.\"",
+   "00:03.0-00:05.0 \"No need to shame the green bubbles anymore.\"",
+   "00:05.0-00:07.0 \"Photos and videos, they're clear.\"",
+   "00:07.0-00:08.0 \"Emoji reactions?\"",
+   "00:08.0-00:10.0 \"The three little dots at the bottom of my text.\"",
+   "00:10.0-00:11.0 \"Dot, dot, dot.\"",
+   "00:11.0-00:12.0 \"Welcome to the team, buddy.\"",
+   "00:12.0-00:15.0 \"Up great to a better phone, keep the group jets.\" (machine transcript; likely errors)"
+  ],
+  "summary": "A Samsung ad styled as a support-group session. It opens on a woman gesturing in an armchair under a 'SAMSUNG presents' title. Two men sit on a blue couch, one comforting the other, and the title reads 'Wilu... switchers' (the word is partly animated and cut off). The man in the green-gray jacket holds a phone and gestures, then gives a thumbs up. The ad ends on a product shot of the Galaxy Z Fold8 Ultra and Fold8 with RCS messaging text, then a black Samsung logo card.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman in an armchair gesturing, with a 'SAMSUNG presents' title over her."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Two men on a blue couch. One has a hand on the other's shoulder, and the other holds a phone. Animated title text is partly formed."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Long-haired man with clasped hands, with the word 'switchers' overlaid. The other man's arm is on his shoulder."
+   },
+   {
+    "at": "00:05.0",
+    "shows": "Close-up of the bearded man in the green-gray quarter-zip, speaking."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Same man gesturing with one hand and holding a phone in the other."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "He gives a thumbs up and holds a phone showing a clock. Legal text appears at the bottom."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "He glances sideways while holding the phone. Legal text is still on screen."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "Wide shot. The two men are on the couch, and the long-haired man holds a white item. Legal text is still on screen."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Product shot of the Galaxy Z Fold8 Ultra and Fold8 with the text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging'."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Black screen with the white Samsung logo."
+   }
+  ]
+ },
+ "media/samsung/fold8-quick-share-2640137879781161.mp4": {
+  "frames_seen_ms": [
+   0,
+   1655,
+   3311,
+   4966,
+   6622,
+   8277,
+   9933,
+   11588,
+   13244,
+   14900
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "What happens between the sampled frames, such as how the man's shirt comes off or the exact on-screen Quick Share steps. Whether the phone the woman holds at the start is a Samsung device. The audio is from a machine transcript, so some wording may be wrong (e.g. 'You've taught me', 'air drop'). Whether the disclaimer is on screen outside the 8.3s and 9.9s frames. The clip's full text is not legible at this resolution.",
+  "on_screen_text": [
+   "SAMSUNG",
+   "presents",
+   "switchers",
+   "Quick Share",
+   "The all-new Galaxy Z Fold8 Ultra | Fold8",
+   "with Quick Share",
+   "Quick Share available between select Galaxy devices and compatible Apple devices, subj. to change without notice, and provided by Google. Requires Bluetooth connection. AirDrop® is a registered trademark of Apple Inc.",
+   "12:45 (phone lock screen clock)",
+   "Ad copy field: Explore what you can do on the Galaxy Z Fold8.",
+   "CTA field: Learn More"
+  ],
+  "people_and_setting": "Indoor living room with a blue velvet sofa, framed art and warm decor. A woman with long curly dark hair wearing a yellow cardigan and jeans. A man with dark hair, a necklace, a green overshirt and white tank top, later shown shirtless. Hands appear in the close-ups of the phone. The final product shot is on a wooden table in front of bookshelves.",
+  "product_visibility": "The woman holds a phone in the first two frames (0:00–1:7), but it is small and hard to identify. The Fold8 is clearly visible in close-up at 8.3s (lilac, unfolded, with a lock screen) and 9.9s (unfolded tablet-style, with a Quick Share pop-up on screen). At 13.2s the Galaxy Z Fold8 Ultra (dark) and Fold8 (lilac) stand upright on a table, with a third phone partly visible at the right edge. The product is not visible at 3.3s, 6.6s or 11.6s.",
+  "spoken_lines": [
+   "00:00.0 \"You're afraid of switching your phone?\"",
+   "00:02.0 \"You've taught me.\"",
+   "00:03.0 \"What's the deal?\"",
+   "00:04.0 \"I just want to be free to air drop my friends.\"",
+   "00:06.0 \"I want to be free to share my photos.\"",
+   "00:08.0 \"But this has QuickShare,\"",
+   "00:09.0 \"which is now compatible with AirDrop.\"",
+   "00:11.0 \"Okay, I'm ready.\"",
+   "00:12.0 \"QuickShare with anyone.\"",
+   "00:14.0 \"I just need my shirt off.\" (machine transcript, may contain errors)"
+  ],
+  "summary": "A woman in a yellow cardigan and a man in a green shirt and white tank top sit on a blue sofa; a 'Samsung presents switchers' title opens the clip. They discuss switching phones and sharing with AirDrop users, then the clip shows a Galaxy Z Fold8 with a Quick Share screen. The man appears shirtless, and the clip ends on a product shot with the Fold8 Ultra and Fold8, then a Samsung logo on black.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Woman on blue sofa holding a phone, man's hands holding a phone in the foreground. 'SAMSUNG presents' overlaid."
+   },
+   {
+    "at": "00:01.7",
+    "shows": "Same shot, the text 'switchers' overlaid. The woman looks sideways, unimpressed."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Close-up of the woman looking down, no text."
+   },
+   {
+    "at": "00:04.9",
+    "shows": "Wider shot: the man in a green shirt and white tank top speaks while the woman looks at him, phone in hand."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Close-up of the man in the white tank top, mid-speech and moving."
+   },
+   {
+    "at": "00:08.3",
+    "shows": "Close-up of hands holding a lilac Fold8, partly unfolded, with the lock screen showing 12:45. Disclaimer text at the bottom."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Hands using an unfolded Fold8; a Quick Share pop-up on screen. 'Quick Share' caption at top left. Disclaimer at the bottom."
+   },
+   {
+    "at": "00:11.6",
+    "shows": "The man shirtless on the sofa, speaking."
+   },
+   {
+    "at": "00:13.2",
+    "shows": "Two Fold8 phones standing on a table. Text: 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share'."
+   },
+   {
+    "at": "00:14.9",
+    "shows": "Black end card with white SAMSUNG logo."
+   }
+  ]
+ },
+ "media/square/merchant-payment-setup-1430259711995845.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the terminal screen shows anything. The brand of the terminal is not legible, and the image alone does not confirm it is a Square device. Whether the image is part of a video or carousel. The CTA \"See details\" and the ad copy come from the metadata, not the image.",
+  "on_screen_text": [
+   "Easy to set up.",
+   "Ready to sell."
+  ],
+  "people_and_setting": "A café or food counter interior. The central person is smiling and wears a dark cap, glasses and an apron over a gray shirt. Another person in a dark top is blurred behind them. A person in a green jacket is partly visible at left. A person in blue at right holds out a card. Shelving is in the background. Food in red-checkered paper sits on the counter at the bottom.",
+  "product_visibility": "The Square logo (a square within a rounded square) is at top left. A tablet or payment terminal sits on the counter at center, with a dark screen and little detail. A card is held near it at lower right. No other Square product is clearly legible.",
+  "summary": "A still image with a white upper half showing a small Square logo and the headline \"Easy to set up. Ready to sell.\" The lower half is a photo of a food-service counter where a smiling person in a cap, glasses and apron holds a wrapped item. Motion blur affects the background and other people. A card is held out at lower right."
+ },
+ "media/square/stored-card-invoice-workflow-1035355455972728.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The image doesn't show stored cards on file or invoices, which the ad copy mentions. It doesn't show what the Square logo on the terminal screen displays, or whether a transaction is under way. The CTA button \"Learn More\" and the ad copy come from the metadata, not the image.",
+  "on_screen_text": [
+   "Square",
+   "Switch to Square and get paid faster."
+  ],
+  "people_and_setting": "A bar or taproom with a wooden counter and beer taps along the back. A red-haired person with glasses stands behind the counter, smiling. Two people with long brown hair face away from the camera in the foreground. Part of another person in a plaid shirt is visible at upper right. One person's hand rests near the card reader on the counter.",
+  "product_visibility": "A Square point-of-sale terminal on a stand sits on the counter at center, facing the red-haired person. A small black card reader or device is on the counter at right. Both are visible but small in the photo. The Square logo is at the top of the image.",
+  "summary": "Static ad on a white background. The Square logo sits at top, with the headline \"Switch to Square and get paid faster.\" below it. A photo fills the lower half. It shows a smiling person with red hair and glasses behind a wooden bar counter, facing two other people seen from behind. A Square terminal and a card reader are on the counter."
+ },
+ "media/starbucks/payment-and-rewards-1154833236943632.mp4": {
+  "frames_seen_ms": [
+   0,
+   1098,
+   2197,
+   3296,
+   4395,
+   5494,
+   6593,
+   7692,
+   8791,
+   9890
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the sampled frames, including transition styles and exact animation timing. The audio is music or ambient with no speech detected. The '[HAPPY MUSIC]' caption is on screen, but the actual music cannot be heard from frames. The 'Install Now' CTA from the ad metadata does not appear in the video frames. Whether the in-app screen animates between frames cannot be determined.",
+  "on_screen_text": [
+   "STARBUCKS® REWARDS",
+   "[HAPPY MUSIC]",
+   "485★",
+   "Review order (2)",
+   "Label",
+   "Circle C Ecarpment",
+   "1.5 mi",
+   "In store",
+   "5–8 mins",
+   "or reschedule",
+   "Iced Gingerbread Chai Latte",
+   "Grande 16 fl oz",
+   "310 calories",
+   "200★ item",
+   "$5.45",
+   "Iced Caffé Latte",
+   "350 calories",
+   "$5.25",
+   "Order in the app & pay your way",
+   "Pay with cash, card or the app",
+   "Whatever you use, earn Rewards",
+   "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details."
+  ],
+  "people_and_setting": "No people appear. The background is a cream colour with gold star shapes that change position between frames. Scene 1 is a phone mockup. Scenes 2 and 3 are studio product shots of drinks on a reflective surface.",
+  "product_visibility": "The product is visible throughout. 0:00–3.3 shows the Starbucks app order-review screen with two iced drinks listed. 3.3–6.6 shows three holiday drinks in Starbucks cups (a red holiday cup with whipped cream, and two clear cups with the Siren logo). 6.6–10.0 shows two iced drinks and a snowman cookie on a silver tray. The Siren logo is clearly legible on the cups. The 'STARBUCKS® REWARDS' wordmark stays at the top of every frame.",
+  "spoken_lines": [],
+  "summary": "A vertical holiday-themed Starbucks Rewards video. It opens on a phone screen showing an in-app 'Review order (2)' page with the headline 'Order in the app & pay your way'. It then cuts to three holiday drinks with 'Pay with cash, card or the app'. It ends on two drinks and a snowman cookie on a silver tray with 'Whatever you use, earn Rewards' and a disclaimer.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Phone mockup of the Starbucks app 'Review order (2)' screen on a cream background with gold stars and the STARBUCKS® REWARDS logo. No headline yet."
+   },
+   {
+    "at": "00:01.1",
+    "shows": "Headline 'Order in the app & pay your way' appears above the phone."
+   },
+   {
+    "at": "00:02.2",
+    "shows": "Same phone screen and headline; the stars have moved."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "Cut to three holiday drinks (red holiday cup and two clear cups) with no headline."
+   },
+   {
+    "at": "00:04.4",
+    "shows": "Headline 'Pay with cash, card or the app' over the three drinks."
+   },
+   {
+    "at": "00:05.5",
+    "shows": "Same drinks and headline."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "Cut to an iced drink and a snowman cookie on a silver tray, with a second drink at the right. No headline."
+   },
+   {
+    "at": "00:07.7",
+    "shows": "Headline 'Whatever you use, earn Rewards' appears with small-print disclaimer."
+   },
+   {
+    "at": "00:08.8",
+    "shows": "Same headline and disclaimer, now fully legible."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "Same frame held at the end. No separate CTA button or end card is visible."
+   }
+  ]
+ },
+ "media/starbucks/scheduled-pickup-1094349916323568.mp4": {
+  "frames_seen_ms": [
+   0,
+   1098,
+   2197,
+   3296,
+   4395,
+   5494,
+   6593,
+   7692,
+   8791,
+   9890
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Whether the clip has speech or any audio beyond the \"[FUNKY MUSIC]\" caption: the transcript detected no speech. Nothing is known about motion or transitions between the sampled frames, including exact cut points. The \"Install Now\" CTA button from the ad metadata does not appear in the frames. The app interface is only partly shown, so the ordering flow beyond the time picker is unknown.",
+  "on_screen_text": [
+   "STARBUCKS® REWARDS",
+   "[FUNKY MUSIC]",
+   "Coffee break? We've got you.",
+   "Order ahead in the app",
+   "Pick the time that works for you",
+   "Pickup time",
+   "3–6 mins",
+   "or schedule",
+   "ASAP in 3-6 mins",
+   "11:10-11:15",
+   "11:15-11:20",
+   "Download the app and join",
+   "At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for details."
+  ],
+  "people_and_setting": "A woman with reddish hair, a green knit top and green nail polish smiles and holds up a drink indoors (0:00–0:02). In the next scene a person in a denim jacket with green nails holds a phone and a keyring outdoors, with trees and sky behind (2.2–4.4 s). The remaining scenes are an abstract close-up of coffee with no people.",
+  "product_visibility": "The green iced drink in a clear cup with the Starbucks siren logo is visible at the right of the first two frames (0:00–1.1 s). The Starbucks app appears only as a UI mock-up of a pickup-time dropdown (5.5–6.6 s). The phone in the second scene is shown from the side and its screen is not visible. The coffee close-up fills the background for the rest of the clip.",
+  "spoken_lines": [],
+  "summary": "A vertical 10-second Starbucks Rewards video. It opens on a smiling woman holding up a green iced drink in a Starbucks cup, with the headline \"Coffee break? We've got you.\" It then cuts to a hand holding a phone and keys, with the caption \"Order ahead in the app\". The last part is a close-up of coffee/crema with \"Pick the time that works for you\" and an animated pickup-time selector, and it ends on \"Download the app and join\" with a legal line.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "A smiling woman holds up a green iced drink in a Starbucks cup. The \"STARBUCKS® REWARDS\" logo and a \"[FUNKY MUSIC]\" caption are at the top."
+   },
+   {
+    "at": "00:01.1",
+    "shows": "The same shot, now with the headline \"Coffee break? We've got you.\""
+   },
+   {
+    "at": "00:02.2",
+    "shows": "A hand with green nails holds a phone and keys, in front of a denim jacket, with trees and sky behind. No headline yet."
+   },
+   {
+    "at": "00:03.3",
+    "shows": "The same shot with the caption \"Order ahead in the app\"."
+   },
+   {
+    "at": "00:04.4",
+    "shows": "A close-up of coffee crema and bubbles with the headline \"Pick the time that works for you\"."
+   },
+   {
+    "at": "00:05.5",
+    "shows": "A green \"Pickup time\" selector reading \"3–6 mins or schedule\" appears, with a white \"ASAP in 3-6 mins\" option."
+   },
+   {
+    "at": "00:06.6",
+    "shows": "The dropdown is expanded to show \"ASAP in 3-6 mins\", \"11:10-11:15\" (highlighted) and \"11:15-11:20\"."
+   },
+   {
+    "at": "00:07.7",
+    "shows": "The UI and headline are gone. Large text reads \"Download the app and join\", with a small legal line at the bottom."
+   },
+   {
+    "at": "00:08.8",
+    "shows": "The same end card, unchanged."
+   },
+   {
+    "at": "00:09.9",
+    "shows": "The same end card, unchanged, still over the coffee close-up."
+   }
+  ]
+ },
+ "media/stripe/get-paid-without-code-956203527035969.mp4": {
+  "frames_seen_ms": [
+   0,
+   2866,
+   5733,
+   8600,
+   11466,
+   14333,
+   17200,
+   20066,
+   22933,
+   25800
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Audio is not described beyond the machine transcript, which detected no speech, so any music or sound effects are unknown. Animation and transitions between the sampled frames cannot be seen. The ad does not show the \"Sign Up\" CTA button from the metadata, and test mode is not shown. It is also unclear whether the cursor clicked Payment link in the menu, because the frame at 00:08.6 only shows the cursor on Invoice. The Lora.app form frame at 00:11.5 has overlapping text, so the exact field layout is unclear.",
+  "on_screen_text": [
+   "Now that you can build faster",
+   "Launch sooner with Stripe",
+   "Invoice",
+   "Subscription",
+   "Payment link",
+   "Payment page",
+   "After payment",
+   "Product",
+   "Choose existing or add new",
+   "Lora.app",
+   "$15.00 USD",
+   "Buy",
+   "Create link",
+   "do we have a link to share?",
+   "here it is!",
+   "https://buy.stripe.com/aF9Uk",
+   "Start selling in minutes with payment links",
+   "stripe",
+   "Get started today"
+  ],
+  "people_and_setting": "No people. The video uses flat purple backgrounds and light lavender UI mockups. A mouse cursor is visible in the dashboard frames. A chat-bubble exchange appears at 00:17.2.",
+  "product_visibility": "Stripe's Payment Link feature is shown as a dashboard mockup from 00:08.6 to 00:17.2. The + menu lists Payment link. The product form is for Lora.app at $15.00 USD. A preview card shows a Buy button with card logos, and a Create link button follows. The link https://buy.stripe.com/aF9Uk appears in a chat message. The Stripe wordmark is on the end card at 00:25.8.",
+  "summary": "Vertical Stripe ad on a purple background opens with the text \"Now that you can build faster\" and then \"Launch sooner with Stripe\". It then switches to a light UI demo: the + menu with Payment link, a product form for Lora.app at $15.00 USD, a \"Create link\" button, and a chat in which the link is shared. It ends on the text \"Start selling in minutes with payment links\" and a Stripe logo with \"Get started today\"."
+ },
+ "media/stripe/share-a-payment-link-1683921193299585.mp4": {
+  "frames_seen_ms": [
+   0,
+   5133,
+   10266,
+   15400,
+   20533,
+   25666,
+   30800,
+   35933,
+   41066,
+   46200
+  ],
+  "kind": "video",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "Anything between the ten sampled frames, such as transitions, cursor actions and exact caption timing. The CTA \"Sign Up\" and the ad copy come from metadata and are not shown on screen. Music or sound effects are not determinable from the machine transcript. The transcript is machine-generated and may contain errors; the segment at 00:26.2 appears to be missing its start. Whether the man is a real customer or a paid creator cannot be told.",
+  "on_screen_text": [
+   "I WAS",
+   "CHANGED",
+   "CREATE",
+   "EMBED",
+   "BIOS.",
+   "METHODS.",
+   "COMPLIANCE",
+   "QUARTER",
+   "ONE.",
+   "stripe",
+   "Add a product",
+   "Consulting Session – 60 Minutes",
+   "Preview",
+   "Buy button",
+   "Change button text",
+   "Book a Consultation",
+   "Pay with link",
+   "Payment method",
+   "Card",
+   "AU BECS Direct Debit",
+   "WeChat",
+   "Alipay",
+   "Continue with Alipay",
+   "Powered by stripe",
+   "buy.stripe.com/test_cNiaEP9ur8Tp4781b4...",
+   "Professional dashboard",
+   "Edit profile",
+   "Share profile",
+   "Email",
+   "New customers",
+   "Failed payments",
+   "Top customers by spend"
+  ],
+  "people_and_setting": "One adult man wearing a dark grey cap with a yellow logo patch, clear-framed glasses and a black top, seated in front of a shelf with red and teal items and a warm lamp glow. Screen-recording segments show Stripe dashboard UI and a smartphone (9:41 status bar) with a blurred social profile.",
+  "product_visibility": "Stripe's product is shown via screen recordings: the Add a product form ($299.00, A$ 299.00, one-off) at 00:10.3, the Buy button embed settings at 00:15.4, a bio link on a phone at 00:20.5, a checkout page with Link, Card, AU BECS, WeChat, Alipay at 00:25.7, and a dashboard at 00:30.8. The Stripe logo fills the end card at 00:46.2.",
+  "spoken_lines": [
+   "00:00.0 \"I was testing countless payment systems for my consulting business and I finally found something that actually changed how I work.\"",
+   "00:06.2 \"I use Stripes payment links and it literally takes like 30 seconds.\"",
+   "00:10.2 \"Simply create a link, send it to the client and get paid instantly, but here's a hidden feature I discovered.\"",
+   "00:15.0 \"You can embed these payment links anywhere, your website, email signature or even social media bios.\"",
+   "00:20.9 \"Clients can pay with whatever method they prefer, cards, wallets or even local payment methods.\"",
+   "00:26.2 \"dashboard shows everything in real-time, who paid when, from where.\"",
+   "00:30.2 \"All the compliance and security stuff already built in.\"",
+   "00:32.8 \"I went from chasing payments to just receiving them.\"",
+   "00:35.9 \"Last quarter, I processed payments from 12 different countries, same simple workflow for each one.\"",
+   "00:41.4 \"If you're still juggling multiple payment tools, you're making it harder than it needs to be.\"",
+   "00:45.5 \"Check out Stripe today.\""
+  ],
+  "summary": "A man in a cap and clear glasses talks to camera in a home-office setting, narrating how he uses Stripe Payment Links for his consulting business. Talking-head shots alternate with screen recordings: Stripe product creation form, a Buy button embed configurator, a phone showing a stripe.com link in a social bio, a checkout page with multiple payment methods, and a dashboard with charts. It ends on a white end card with the Stripe logo. Word-by-word captions in black pills appear mid-screen throughout.",
+  "timeline": [
+   {
+    "at": "00:00.0",
+    "shows": "Man talking to camera, caption \"I WAS\"."
+   },
+   {
+    "at": "00:05.1",
+    "shows": "Same talking-head shot, caption \"CHANGED\", hand gesturing at lower left."
+   },
+   {
+    "at": "00:10.3",
+    "shows": "Split screen: Stripe \"Add a product\" form above, man below; caption \"CREATE\"."
+   },
+   {
+    "at": "00:15.4",
+    "shows": "Split screen: Buy button configuration panel above, man below; caption \"EMBED\"."
+   },
+   {
+    "at": "00:20.5",
+    "shows": "Phone mockup of a social profile with a buy.stripe.com test link in the bio; caption \"BIOS.\"."
+   },
+   {
+    "at": "00:25.7",
+    "shows": "Checkout page with Pay with Link and payment method options, Alipay selected; caption \"METHODS.\"."
+   },
+   {
+    "at": "00:30.8",
+    "shows": "Split screen: dashboard charts above, man below; caption \"COMPLIANCE\"."
+   },
+   {
+    "at": "00:35.9",
+    "shows": "Man talking to camera, caption \"QUARTER\"."
+   },
+   {
+    "at": "00:41.1",
+    "shows": "Man talking to camera, caption \"ONE.\"."
+   },
+   {
+    "at": "00:46.2",
+    "shows": "White end card with purple Stripe logo."
+   }
+  ]
+ },
+ "media/target/airpods-max-product-still-1136690552479592.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The exact product model cannot be confirmed from the image alone. Ad copy ('Shop the latest at Target. Apple AirPods Max - Blue') and CTA ('Shop Now') come from metadata, not the image. Price, the landing page and any brand logo are not shown.",
+  "on_screen_text": [],
+  "people_and_setting": "No people. Plain white studio background.",
+  "product_visibility": "The product fills most of the frame and is centered, in sharp focus and well lit. Two white earbuds with stems are shown. The left stem's base has a small charging port. The right stem is marked 'R'. The earbuds are white, not blue, and are not over-ear headphones. The accompanying ad copy names 'Apple AirPods Max - Blue', which does not match what is visible in the image.",
+  "summary": "A still product image on a plain white background showing a pair of white wireless earbuds with stems, angled side by side. The left earbud shows its back with a dark mesh oval; the right one is turned to show the speaker mesh opening and a small black sensor, with a letter 'R' on its stem. No text, price or logo is overlaid."
+ },
+ "media/target/airpods-max-sound-waves-3648227128660176.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad copy (\"Listening. Remastered.\", the 5% Target Circle Card offer, the \"Shop Now\" CTA and Target branding) is not visible in the image. It comes only from the metadata. The exact colour names of the headphones are not given. Anything outside the frame is unknown.",
+  "on_screen_text": [
+   "AirPods Max 2"
+  ],
+  "people_and_setting": "No people. Plain light grey or off-white studio background.",
+  "product_visibility": "The product is the central subject and is clear and large. It fills the middle of the frame, with the cream pair in front and smaller pairs in other colours layered behind it. The Apple logo and \"AirPods Max 2\" name appear above it.",
+  "summary": "A vertical still on a light grey background. An Apple logo and the text \"AirPods Max 2\" sit at the top. Below it, several pairs of over-ear headphones are nested and concentric, in cream/starlight, orange, white/lavender, purple and dark teal-grey. The nested bands and ear cups form a sound-wave-like arc pattern."
+ },
+ "media/target/apple-holiday-assortment-1332346628909092.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The exact phone and iPad models and the case brands can't be told from the image. The image has no price, Target branding or CTA text. The ad copy and CTA (\"Shop Now\") come from the metadata, not the image. Nothing about delivery or ZIP availability appears in the image itself.",
+  "on_screen_text": [
+   "Give the gift of whoa!"
+  ],
+  "people_and_setting": "No people. Flat graphic layout on a cream/beige background, with two dark teal-green square tiles in the lower half.",
+  "product_visibility": "Apple products fill the image. Three phones in cases (orange translucent, black, yellow-green) sit in the top row, each with a visible Apple logo and camera cutouts. An iPad with a keyboard case is in the bottom-left tile and an AirTag is in the bottom-right tile. All are clearly visible. No Target logo or price is visible in the image.",
+  "summary": "A still vertical image on a cream background with the headline \"Give the gift of whoa!\" above three phone cases (orange clear, black, yellow-green) shown on phones from the back. Below are two square teal/green tiles: one with an iPad in a keyboard folio case and one with an Apple AirTag."
+ },
+ "media/target/apple-watch-series-12-1413050974101019.jpg": {
+  "kind": "image",
+  "model": "claude-sonnet-5-5",
+  "not_determinable": "The ad copy mentions the Target Circle Card 5% offer, the Shop Now CTA and Target availability, but none of these appear in the image. The image has no Target logo or price. The small text is too small to confirm every character. The watch's exact finish and the text on its screen beyond '62' can't be read.",
+  "on_screen_text": [
+   "New",
+   "The most accurate heart rate sensing in a wearable.",
+   "WATCH SERIES 12",
+   "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy"
+  ],
+  "people_and_setting": "No people. Product shown against a plain light gray studio background.",
+  "product_visibility": "Two Apple Watch units are centered in the middle of the frame and are large and clear. The front watch's screen shows a red heart graphic, the number 62 and a heart rate graph. The other watch is shown from the back with a green sensor glow. Both have dark bronze mesh bands. The Apple Watch Series 12 wordmark sits below the product.",
+  "summary": "Vertical still ad on a light gray background. A red \"New\" tab sits at top center, followed by the headline \"The most accurate heart rate sensing in a wearable.\" Below it are two Apple Watches with dark bronze mesh bands: one shows a red heart and a heart rate of 62, the other shows its back with a green sensor. An Apple Watch Series 12 logo and small disclaimer text come after."
+ }
+}

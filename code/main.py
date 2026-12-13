@@ -57,13 +57,18 @@ def main():
     ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--force", action="store_true", help="ignore cached results")
+    ap.add_argument("--backend", choices=["cli", "sdk"], default="cli",
+                    help="cli: Claude Code CLI with the MCP tool server (default, used for the submitted run). "
+                         "sdk: Anthropic Python SDK, needs `pip install anthropic` and ANTHROPIC_API_KEY")
+    ap.add_argument("--keep", metavar="NAME", help="with --force: copy each replaced accepted record to runs/<run>/<NAME>/ first")
     ap.add_argument("--csv-only", action="store_true", help="only rebuild the CSV from cached results")
     args = ap.parse_args()
 
     ids = args.cases or data.case_ids(args.set)
     run_dir = Path(__file__).resolve().parent / "runs" / args.run
     if not args.csv_only:
-        runner.run_many(ids, run_dir, args.model, workers=args.workers, force=args.force)
+        runner.run_many(ids, run_dir, args.model, workers=args.workers, force=args.force,
+                        keep_dir=run_dir / args.keep if args.keep else None, backend=args.backend)
     dest = REPO / "output.csv" if args.set == "scored" and not args.cases else run_dir / f"{args.set}_output.csv"
     missing = write_csv(ids, run_dir, dest)
     print(f"wrote {dest} with {len(ids) - len(missing)} of {len(ids)} rows")

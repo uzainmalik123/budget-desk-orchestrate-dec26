@@ -2,11 +2,11 @@
 
 Owner: uzainmalik666 · Drafted 2026-12-12 · Submission closes 2026-12-13 12:30 UTC
 
-## 0. Status as of 2026-12-13 10:10 UTC
+## 0. Status as of 2026-12-13 10:55 UTC
 
-Legend: DONE = built and run. TBD = blocked or not started; do these on your machine.
+Legend: DONE = built, run and checked. OPEN = needs a person. Every item that was TBD on 2026-12-13 10:10 UTC is listed in the second and third tables with what happened to it.
 
-### Done
+### Done in the first build session
 
 | Item | Status | Where |
 | --- | --- | --- |
@@ -18,38 +18,54 @@ Legend: DONE = built and run. TBD = blocked or not started; do these on your mac
 | `output.csv` writer; 500 rows, contract checks pass, 0 verifier errors | DONE | `code/main.py`, `output.csv` (not in git) |
 | Sample-set regression: allocations match 37 of 37 | DONE | `code/evaluation/sample_check.py`, `code/runs/dev1/` |
 | Evaluator: verifier + trace review + LLM judge | DONE | `code/evaluation/main.py` |
-| Repair pass: 34 failed cases re-planned once with the judge's note | DONE | `code/runs/final/superseded/` |
-| `evaluation.md`: 286 pass, 204 pass with notes, 10 fail | DONE | `code/evaluation/evaluation.md` |
-| `usage_report.md` | DONE | `code/evaluation/usage_report.md` |
+| Repair pass: failed cases re-planned once with the judge's note | DONE | `code/runs/final/superseded/` |
+| `evaluation.md` and `usage_report.md` | DONE | `code/evaluation/` |
 | Solution README with reproduce commands | DONE | `code/README.md` |
 | Still-image creative inspection | DONE | `inspect_creative` in `tools.py` |
 
-### TBD (blocked on this machine)
+### Items that were "TBD (blocked on this machine)"
 
-| Item | Why it is TBD | What to do |
+| Item | Status | What was done |
 | --- | --- | --- |
-| Video frame inspection | No ffmpeg here, and installing one was blocked. The ffmpeg code path in `tools.py` is written but has never been executed. 73 cases could not see footage. | 1. Install ffmpeg (`sudo apt-get install -y ffmpeg` or `brew install ffmpeg`). 2. Test: `BUDGET_DESK_CASE=case_71 python3 -c "import sys; sys.path.insert(0,'code'); from budget_desk import tools; print([c['type'] for c in tools.inspect_creative('ad_200', 400, 4400, 4)])"` should print text and image entries. 3. Re-run the affected cases (command below). |
-| Re-run of the 73 video-limited cases | Depends on ffmpeg | `grep -l "video frames unavailable" code/runs/final/case_*.json \| xargs -n1 basename \| sed 's/.json//' > /tmp/video_cases.txt`, then `python3 code/main.py --run final --force --cases $(cat /tmp/video_cases.txt)`, then `python3 code/main.py --run final --csv-only` to rebuild `output.csv` |
-| Re-evaluation after that re-run | Depends on the re-run | `python3 code/evaluation/main.py --run final --repair`, then `python3 code/main.py --run final --csv-only` |
-| The 10 remaining judge fails (cases 71, 126, 192, 216, 236, 305, 379, 394, 446, 536) | The ones spot-checked depend on footage | Covered by the two steps above; read their entries in `evaluation.md` afterwards |
-| `code.zip` and `chat_transcript.zip` | Packaging waits for your request; the session trace is complete only after the session closes | Follow `SUBMISSION.md`; stage `code/` without `.cache/`, `__pycache__/`, `runs/smoke/`, `runs/*.log` |
-| Upload, final submission, AI interview | Yours to confirm | Challenge page or the Orchestrate MCP |
+| Video frame inspection | DONE | ffmpeg 9.0.1 is installed on this machine. The frame path ran for the first time and works: the PRD test printed text and image blocks. Now covered by `tests/test_data.py`. |
+| Re-run of the video-limited cases | DONE | 75 cases had "video frames unavailable" in their trace (the earlier count of 73 was low). All 75 were re-planned and accepted; 72 inspected footage. The 25 that had already been through the repair pass were re-planned with `claude-opus-5-5`, the other 50 with `claude-sonnet-5-5`. Earlier records are kept in `code/runs/final/pre_video/`. |
+| Re-evaluation after that re-run | DONE | `python3 code/evaluation/main.py --run final --repair`. Verdicts: 324 pass, 176 pass with notes, 0 fail, 0 verifier errors, after this re-run and the two bug-fix re-runs below (before: 286 pass, 204 pass with notes, 10 fail). |
+| The 10 remaining judge fails (cases 71, 126, 192, 216, 236, 305, 379, 394, 446, 536) | DONE | None of the ten fails now. `case_446` failed once more after the video re-run and passed after one repair. |
+| `code.zip` and `chat_transcript.zip` | DONE (rebuild once more, see below) | `python3 code/scripts/package_submission.py` builds and checks both. See "Open, for you" below for the trace caveat. |
+| Upload, final submission, AI interview | OPEN | Yours. See "Open, for you". |
 
-### TBD (not started, optional)
+### Items that were "TBD (not started, optional)"
 
-| Item | Note |
-| --- | --- |
-| Audio transcription of video ads | No tool for it; plans never claim what is said in a clip |
-| Creative cards cached per asset (P2) | Would cut repeat vision tokens |
-| Per-trap accuracy breakdown in the evaluation report (P2) | Needs a trap label per case |
-| Pure Anthropic SDK backend (no Claude Code CLI) | The runner needs the `claude` CLI today; it works with a login or `ANTHROPIC_API_KEY` |
-| Unit tests for `verify.py` and `data.py` | Current check is the 37 worked plans passing the verifier |
+| Item | Status | What was done |
+| --- | --- | --- |
+| Audio transcription of video ads | DONE, not used by the submitted plans | `code/scripts/transcribe_audio.py` (faster-whisper) writes `code/budget_desk/assets/audio_transcripts.json`. `inspect_creative` returns the lines spoken inside the requested window with timestamps, labelled as a machine transcript. All 28 clips are transcribed (faster-whisper base, run locally); 18 have speech. Covered by tests. The transcripts were finished after the re-runs, so none of the 500 submitted plans quotes speech. A fresh run will see them. |
+| Creative cards cached per asset (P2) | DONE, opt-in | `code/scripts/build_creative_cards.py` wrote 80 (one per asset: 49 images, 28 videos, 3 carousels; about $2.20) cards to `code/budget_desk/assets/creative_cards.json`. With `BUDGET_DESK_CARDS=1`, `inspect_creative` without a time window returns the card as text; a window or `look=true` still returns pixels. Off by default and off for the submitted run, so its token saving is not measured on the 500 cases. |
+| Per-trap accuracy breakdown in the evaluation report (P2) | DONE | `code/evaluation/traps.py` labels every request with 16 trap families from the records and question text (no model). `evaluation.md` has a "Verdicts by trap family" table. |
+| Pure Anthropic SDK backend (no Claude Code CLI) | DONE, live path not run | `python3 code/main.py --backend sdk` (`code/budget_desk/sdk_backend.py`, `dispatch.py`). Same prompt, tools, verifier and record format. The tool loop is tested against a scripted client (`tests/test_sdk_backend.py`). No API key or `anthropic` package on this machine, so no real API call has been made through it. Before relying on it: `pip install anthropic`, set `ANTHROPIC_API_KEY`, run `python3 code/main.py --backend sdk --run sdk1 --cases case_36`. |
+| Unit tests for `verify.py` and `data.py` | DONE | `python3 -m unittest discover -s code/tests`: 66 tests, all pass. They also cover the tools, the 500 shipped plans and the SDK loop. |
+
+### Bugs found and fixed while doing the above
+
+| Bug | Effect | Fix |
+| --- | --- | --- |
+| `query_performance` failed with "unable to open database" on this machine | SQLite here needs `uri=True` for the read-only attach. The tool worked on the first build machine (41 calls, no such error) and failed here: 10 calls across 7 of the re-planned cases. | `data.all_connection` opens with `uri=True`. The 7 cases (106, 165, 170, 171, 176, 328, 407) were re-planned again; earlier records in `code/runs/final/pre_sqlfix/`. Found by a unit test. |
+| Carousel ads returned "media file missing" | 6 ads store several image files in one `media_path`. The planner could not see them in 6 scored cases (89, 188, 303, 374, 471, 598). | `inspect_creative` returns every carousel image in order. The 6 cases were re-planned; earlier records in `code/runs/final/pre_carousel/`. Found while building creative cards. |
+| A forced re-run could replace an accepted plan with a failed attempt | Not triggered, but possible with `--force` | `runner.run_many` restores the accepted record if the new attempt fails; `--keep NAME` archives the replaced record. |
+
+### Open, for you
+
+1. **Rebuild the transcript archive after closing this session.** `chat_transcript.zip` was built from inside the running session, so the staged trace stops before the final messages. Close the session, then run `python3 code/scripts/package_submission.py --redact <your email>` from a plain shell and upload the fresh files.
+2. **The first build session's trace is not on this machine.** No session file under `~/.claude/projects/` mentions this project except the second session. If the first session ran under another user or machine, copy its `.jsonl` into `agent-trace/claude-code/` and pass both folders with `--sessions`. The readable export you pasted is inside the second session's trace, and `log.txt` records the gap.
+3. **`log.txt` from the first session was not carried over** (it is kept out of git and the old checkout path is gone). The new `log.txt` starts with this session and says so. If you still have the old file, put its entries first.
+4. **Upload and final submission.** Three files: `code.zip`, `output.csv`, `chat_transcript.zip`. Upload on the challenge page, or connect the Orchestrate MCP in a new session and ask for the upload. Submissions close 2026-12-13 12:30 UTC; the AI interview window closes 13:30 UTC (both as reported by the Orchestrate MCP in the first session).
+5. **Commit and push.** The work above is in the working tree, not committed.
 
 ### Deviations from the plan
 
-- The session stopped twice, so the overnight build window was lost. Everything above was built in under an hour of active time.
+- The first session stopped twice, so the overnight build window was lost. The items above were finished in a second session on 2026-12-13.
 - Models: planner `claude-sonnet-5-5`, judge and repair `claude-opus-5-5`.
-- Not in git, by the challenge's rules: `log.txt`, `output.csv`, zips and trace staging. Copy `log.txt` and `output.csv` by hand if you move machines.
+- Not in git, by the challenge's rules: `log.txt`, `output.csv`, zips and trace staging (listed in `.git/info/exclude`).
+- The dev sample run (`code/runs/dev1/`, 37 of 37 allocation match) predates ffmpeg and the two bug fixes; it was not re-run.
 
 ## 1. Problem
 
